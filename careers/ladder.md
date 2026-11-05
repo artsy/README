@@ -30,7 +30,7 @@ Individual contributor engineers define a "maker" role at Artsy where a person i
 
 From one level to another, the scope of direct impact gradually increases and so does the sphere of influence. Increased mastery is a necessary condition but isn't sufficient to expand impact.
 
-Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups. Technology changes fast, so we expect a similar pace of learning and growth: we value curiosity and breadth over a fixed profile or toolset.
+Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups. Technology changes fast, so we expect a similar pace of learning and growth: we value curiosity and breadth over a fixed profile or toolset. Our environment is complex and our team is lean, so we value systems thinking, simplicity, and repeatable, robust workflows that let us move quickly and experiment safely.
 
 ```
 Scope of impact:     Self     >        Team          >  Teams  > Org
@@ -108,12 +108,14 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Deep in own area; familiar with shared systems.</li>
           <li>Troubleshoots end-to-end with data, logs, and metrics.</li>
           <li>Designs for security, performance, and scalability across systems.</li>
+          <li>Understands how the systems they touch interact and fail.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Knows production infrastructure end-to-end; regularly improves testing, deployment, monitoring, and alerting.</li>
           <li>Effective across more than one stack or layer.</li>
+          <li>Sees the platform as a system: dependencies, failure modes, and side effects across teams.</li>
           <li>Advanced grasp of security, performance, scalability, and reliability; makes room to invest in them.</li>
           <li>Leaves systems better than found; makes it easier for others to contribute.</li>
         </ul>
@@ -122,6 +124,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Recognized expert in several domains; effective across the entire stack and multiple platforms.</li>
           <li>Builds, operates, and evolves the complex, large-scale systems others build on.</li>
+          <li>Designs for resilience so teams can experiment safely.</li>
         </ul>
       </td>
       <td>
@@ -142,7 +145,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Balances shipping against investing.</li>
-          <li>Picks the right layer or system for a need.</li>
+          <li>Picks the right layer or system for a need; prefers simple, proven solutions.</li>
           <li>Designs small-to-medium features within one application.</li>
         </ul>
       </td>
@@ -187,7 +190,11 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Uses tests, QA, and monitoring to gain confidence, not out of obligation.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Matches rigor to the product's maturity: a new experiment and an established product get the bar each needs.</li>
+        </ul>
+      </td>
       <td>
         <ul>
           <li>Sets and holds the team's quality bar: testing, performance, readability, and shared tech debt.</li>
@@ -302,12 +309,14 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Makes small improvements to shared tools and libraries beyond immediate product work.</li>
+          <li>Automates repetitive steps in their own workflow.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Identifies and delivers infrastructure and product improvements within the team's deliverables.</li>
           <li>Starts from the problem; proposes solutions and refines them iteratively with partners.</li>
+          <li>Turns one-off fixes into repeatable, robust workflows and shares them.</li>
           <li>Contributes to team planning: backlog prioritization, OKRs, roadmap.</li>
         </ul>
       </td>
@@ -316,6 +325,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
           <li>Proposes product and infrastructure improvements backed by customer and business insight, and leads them when best placed to.</li>
           <li>Accelerates the team with technical plans, spikes, proofs of concept, and better tooling.</li>
+          <li>Refines the team's workflows so improvements compound.</li>
           <li>Drives architecture changes beyond the team when needed.</li>
         </ul>
       </td>
@@ -323,6 +333,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Shapes the product and platform roadmap with ideas grounded in customer and business understanding.</li>
           <li>Removes toil and multiplies velocity for many teams through tooling and platform investment.</li>
+          <li>Improves how engineering improves: methods and workflows that spread across the org.</li>
           <li>Bonus: promotes Artsy's engineering brand (writing, speaking, open source).</li>
         </ul>
       </td>
@@ -393,7 +404,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Builds relationships; participates in team rituals.</li>
-          <li>Gives clear, timely progress updates.</li>
+          <li>Works in the open: clear, timely progress updates in shared channels.</li>
           <li>Takes part in code review, QA, and releases.</li>
         </ul>
       </td>
@@ -613,6 +624,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Fixes what they notice (bugs, flaky tests, rough edges) without being asked.</li>
+          <li>Ships small changes quickly; observes and adjusts.</li>
         </ul>
       </td>
       <td>
