@@ -285,7 +285,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>Team impact</td>
       <td>
         <ul>
-          <li>Completes well-defined tasks.</li>
+          <li>Delivers small, scoped tasks; checks direction early and often.</li>
           <li>Seeks out new product areas and technologies to learn.</li>
         </ul>
       </td>
@@ -297,12 +297,13 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Identifies and delivers infrastructure and product improvements within the team's deliverables.</li>
+          <li>Starts from the problem; proposes solutions and refines them iteratively with partners.</li>
           <li>Contributes to team planning: backlog prioritization, OKRs, roadmap.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Turns product and design specs into well-sequenced tasks with clear context.</li>
+          <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
           <li>Proposes product and infrastructure improvements to the PM, backed by customer and business insight.</li>
           <li>Accelerates the team with technical plans, spikes, proofs of concept, and better tooling.</li>
           <li>Drives architecture changes beyond the team when needed.</li>
@@ -425,7 +426,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Mentors others in their area.</li>
           <li>Participates in practice-level decisions.</li>
-          <li>Rallies a small cross-team group around a well-defined problem.</li>
+          <li>Rallies a small cross-team group around a concrete problem.</li>
           <li>Sought out to advise and unblock work in their part of the stack.</li>
         </ul>
       </td>
@@ -458,7 +459,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Collaborates well with engineers and cross-functional partners (PM, Design, Data).</li>
-          <li>Discusses scope and tradeoffs for small-to-medium features with the PM.</li>
+          <li>Shapes scope and tradeoffs for small-to-medium features with the PM, adjusting as they learn.</li>
         </ul>
       </td>
       <td>
