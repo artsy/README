@@ -30,7 +30,7 @@ Individual contributor engineers define a "maker" role at Artsy where a person i
 
 From one level to another, the scope of direct impact gradually increases and so does the sphere of influence. Increased mastery is a necessary condition but isn't sufficient to expand impact.
 
-Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups.
+Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups. Technology changes fast, so we expect a similar pace of learning and growth: we value curiosity and breadth over a fixed profile or toolset.
 
 ```
 Scope of impact:     Self     >        Team          >  Teams  > Org
@@ -105,7 +105,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Deep in own area, familiar with shared systems, keeps broadening.</li>
+          <li>Deep in own area; familiar with shared systems.</li>
           <li>Troubleshoots end-to-end with data, logs, and metrics.</li>
           <li>Designs for security, performance, and scalability across systems.</li>
         </ul>
@@ -206,31 +206,40 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
     </tr>
     <tr>
-      <td>Industry knowledge</td>
-      <td>&nbsp;</td>
+      <td>Learning and growth</td>
+      <td>
+        <ul>
+          <li>Curious: seeks out new product areas and technologies; learns quickly from code, docs, and teammates.</li>
+        </ul>
+      </td>
       <td>
         <ul>
           <li>Follows technology trends via practice meetings, lunch and learns, and reading.</li>
+          <li>Picks up new systems and tools as the work demands.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Current on the landscape within their area; evaluates new technology responsibly, or chooses to stay put.</li>
+          <li>Deliberately broadens across stacks and systems; moves where the need is.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Tracks the broader landscape; judges when to adopt, wait, or retire, and brings proven options to the team.</li>
+          <li>Keeps pace with fast-changing tools; teaches what they learn.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Strong, well-argued opinions on technologies and their place at Artsy; drives adoption or retirement across teams.</li>
+          <li>Models fast learning across domains; sets the example for a curious engineering culture.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Anticipates industry shifts and positions Artsy's platform ahead of them.</li>
+          <li>Grows the organization's capacity to learn and adapt.</li>
         </ul>
       </td>
     </tr>
@@ -288,7 +297,6 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Delivers small, scoped tasks; checks direction early and often.</li>
-          <li>Seeks out new product areas and technologies to learn.</li>
         </ul>
       </td>
       <td>
