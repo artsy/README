@@ -301,22 +301,15 @@ To help with the visualisation of the ladder we have created this visual, inspir
     </tr>
     <tr>
       <td>Team and platform impact</td>
+      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Delivers small, scoped tasks; checks direction early and often.</li>
+          <li>Improves shared tools and automates repetitive steps beyond immediate product work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Makes small improvements to shared tools and libraries beyond immediate product work.</li>
-          <li>Automates repetitive steps in their own workflow.</li>
-        </ul>
-      </td>
-      <td>
-        <ul>
-          <li>Identifies and delivers infrastructure and product improvements within the team's deliverables.</li>
-          <li>Starts from the problem; proposes solutions and refines them iteratively with partners.</li>
-          <li>Turns one-off fixes into repeatable, robust workflows and shares them.</li>
+          <li>Delivers infrastructure and product improvements; turns one-off fixes into repeatable workflows others can use.</li>
           <li>Contributes to team planning: backlog prioritization, OKRs, roadmap.</li>
         </ul>
       </td>
@@ -324,16 +317,13 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
           <li>Proposes product and infrastructure improvements backed by customer and business insight, and leads them when best placed to.</li>
-          <li>Accelerates the team with technical plans, spikes, proofs of concept, and better tooling.</li>
-          <li>Refines the team's workflows so improvements compound.</li>
-          <li>Drives architecture changes beyond the team when needed.</li>
+          <li>Accelerates the team: technical plans, spikes, tooling, and workflows that compound.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Shapes the product and platform roadmap with ideas grounded in customer and business understanding.</li>
-          <li>Removes toil and multiplies velocity for many teams through tooling and platform investment.</li>
-          <li>Improves how engineering improves: methods and workflows that spread across the org.</li>
+          <li>Multiplies velocity across teams: removes toil, invests in the platform, spreads better methods.</li>
           <li>Bonus: promotes Artsy's engineering brand (writing, speaking, open source).</li>
         </ul>
       </td>
@@ -360,7 +350,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Delivers significant business value toward team goals.</li>
           <li>Leads month-scale initiatives involving 2–3 engineers or high complexity.</li>
-          <li>Breaks ambiguous problems into incremental, value-first steps.</li>
+          <li>Starts from the problem; breaks it into incremental, value-first steps, refining with partners.</li>
           <li>Owns outcomes end-to-end: quality, operations, side effects, and follow-ups.</li>
         </ul>
       </td>
@@ -442,25 +432,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Helps other engineers within their area.</li>
+          <li>Helps teammates: thoughtful code review, technical discussion, support in their area.</li>
           <li>Interviews; gives prompt, thoughtful feedback.</li>
-          <li>Gives constructive pull request feedback.</li>
-          <li>Joins technical conversations in the team.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Mentors others in their area.</li>
-          <li>Participates in practice-level decisions.</li>
-          <li>Rallies a small cross-team group around a concrete problem.</li>
-          <li>Sought out to advise and unblock work in their part of the stack.</li>
+          <li>Sought out beyond the team to advise, unblock, and rally people around a concrete problem.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Mentors engineers beyond their own team.</li>
+          <li>Mentors beyond their own team; sets up training and knowledge sharing.</li>
           <li>Runs technical interviews well: mitigates bias, assesses clearly, represents Artsy.</li>
-          <li>Shapes team-wide culture (events, rituals); sets up internal training and knowledge sharing.</li>
         </ul>
       </td>
       <td>
@@ -468,14 +453,13 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Multiplies others: facilitates cross-team work, mentors senior engineers, fills knowledge gaps with training.</li>
           <li>Sought out across engineering for design input, review, and guidance.</li>
           <li>Takes responsibility for engineering culture and morale.</li>
-          <li>Shapes hiring strategy, improves the interview process, and sells Artsy to candidates.</li>
+          <li>Shapes hiring and the interview process; sells Artsy to candidates.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Recognized technical leader across PDDE; the tie-breaker on contested technical questions.</li>
-          <li>Develops the next generation of staff engineers.</li>
-          <li>Shapes the organization's hiring bar and leveling.</li>
+          <li>Grows the next staff engineers; shapes the hiring bar and leveling.</li>
         </ul>
       </td>
     </tr>
@@ -576,7 +560,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
         <ul>
           <li>Sequences assigned tickets with guidance; finds more when done.</li>
           <li>Understands team mission, goals, and backlog.</li>
-          <li>Works autonomously on small tickets with light supervision.</li>
+          <li>Works autonomously on small tickets with light supervision; checks direction early and often.</li>
         </ul>
       </td>
       <td>
