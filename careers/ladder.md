@@ -30,6 +30,8 @@ Individual contributor engineers define a "maker" role at Artsy where a person i
 
 From one level to another, the scope of direct impact gradually increases and so does the sphere of influence. Increased mastery is a necessary condition but isn't sufficient to expand impact.
 
+Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups.
+
 ```
 Scope of impact:     Self     >        Team          >  Teams  > Org
 Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff
@@ -282,7 +284,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
     </tr>
     <tr>
-      <td>Team impact</td>
+      <td>Team and platform impact</td>
       <td>
         <ul>
           <li>Delivers small, scoped tasks; checks direction early and often.</li>
@@ -324,11 +326,15 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
     </tr>
     <tr>
-      <td>Product impact</td>
-      <td>&nbsp;</td>
+      <td>Outcomes</td>
       <td>
         <ul>
-          <li>Reliably delivers features on the team's critical path.</li>
+          <li>Sees own changes through to production and confirms they work.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Reliably delivers on the team's critical path; owns each change through release and follow-up.</li>
         </ul>
       </td>
       <td>
@@ -336,11 +342,12 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Delivers significant business value toward team goals.</li>
           <li>Leads month-scale initiatives involving 2–3 engineers or high complexity.</li>
           <li>Breaks ambiguous problems into incremental, value-first steps.</li>
+          <li>Owns outcomes end-to-end: quality, operations, side effects, and follow-ups.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Leads multi-month initiatives spanning several systems or teams, such as a new technology or a migration.</li>
+          <li>Leads multi-month initiatives spanning several systems or teams, such as a new technology or a migration, from idea to measured result in production.</li>
           <li>Ties initiatives to business metrics and reports on results.</li>
         </ul>
       </td>
@@ -545,7 +552,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
-      <td>Oversight</td>
+      <td>Autonomy</td>
       <td>
         <ul>
           <li>Sequences assigned tickets with guidance; finds more when done.</li>
@@ -590,8 +597,16 @@ To help with the visualisation of the ladder we have created this visual, inspir
     </tr>
     <tr>
       <td>Initiative</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Flags blockers early; picks up the next thing without waiting to be asked.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Fixes what they notice (bugs, flaky tests, rough edges) without being asked.</li>
+        </ul>
+      </td>
       <td>
         <ul>
           <li>Bias for action: act, learn, adjust.</li>
@@ -603,6 +618,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Identifies the team's most important problems and starts on them without being asked.</li>
+          <li>Takes responsibility for the team's results, not just their own tasks.</li>
         </ul>
       </td>
       <td>
