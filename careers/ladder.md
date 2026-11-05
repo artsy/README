@@ -32,7 +32,7 @@ From one level to another, the scope of direct impact gradually increases and so
 
 ```
 Scope of impact:     Self     >        Team          >  Teams  > Org
-Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff+
+Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff
 ```
 
 ### tl;dr
@@ -40,10 +40,9 @@ Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff+
 - Engineer 1 (IC2): Focuses on being an effective individual contributor.
 - Engineer 2 (IC3): Is an effective team member.
 - Senior Engineer 1 (IC4): Consistently drives change and impact across a significant portion of their product team.
-- Senior Engineer 2 (IC5): Consistently drives change and impact across their whole product team.
-- Staff Engineer (IC6): can drive change and impact across multiple teams.
-- Senior Staff Engineer (IC7): can drive change and impact across full Product, Data, Design and Engineering organization
-  - TODO: This level still needs to be added to the ladder.
+- Senior Engineer 2 (IC5): Consistently drives change and impact across their whole team and into adjacent teams.
+- Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
+- Senior Staff Engineer (IC7): Drives change and impact across the full Product, Data, Design, and Engineering (PDDE) organization.
 
 _Note: This ladder is heavily inspired by [Better's Technical Career Ladder](https://better.engineering/technical-career-ladder/) and [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder), which we believe have the appropriate levels of specificity to enable meaningful career development conversations._
 
@@ -83,6 +82,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Technical understanding</td>
@@ -110,15 +110,22 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Knows production infrastructure; regularly improves testing, deployment, monitoring, and alerting.</li>
+          <li>Knows production infrastructure end-to-end; regularly improves testing, deployment, monitoring, and alerting.</li>
+          <li>Effective across more than one stack or layer.</li>
           <li>Advanced grasp of security, performance, scalability, and reliability; makes room to invest in them.</li>
           <li>Leaves systems better than found; makes it easier for others to contribute.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Recognized expert in several domains; competent across the stack.</li>
-          <li>Builds and maintains complex, large-scale, shared systems.</li>
+          <li>Recognized expert in several domains; effective across the entire stack and multiple platforms.</li>
+          <li>Builds, operates, and evolves the complex, large-scale systems others build on.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Authority on the platform's architecture across all stacks and products.</li>
+          <li>Takes on the organization's hardest technical problems.</li>
         </ul>
       </td>
     </tr>
@@ -146,13 +153,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Trusted to think through every aspect of a problem, weighing others' input.</li>
-          <li>Socializes decisions across engineering.</li>
+          <li>Trusted to think through every aspect of a problem; weighs input and decides.</li>
+          <li>Makes and socializes decisions that cross team boundaries.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Shapes engineering's technical roadmap and architecture; anticipates org-level technical issues.</li>
+          <li>Weighs business impact, cost, and risk; chooses the simplest approach that serves the whole platform.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets multi-year technical strategy with leadership, tied to business direction.</li>
+          <li>Decides the organization's hardest build, buy, or retire questions.</li>
         </ul>
       </td>
     </tr>
@@ -174,12 +188,18 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Owns team-wide quality: fixes shared tech debt, holds the bar on testing, performance, and readability.</li>
+          <li>Sets and holds the team's quality bar: testing, performance, readability, and shared tech debt.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Track record of sweeping stability, performance, and scalability gains; reduces complexity to do more with less.</li>
+          <li>Track record of sweeping stability, performance, and scalability gains across services.</li>
+          <li>Reduces complexity and cost across the platform; retires what no longer earns its keep.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Raises the quality bar for the whole organization through standards, tooling, and example.</li>
         </ul>
       </td>
     </tr>
@@ -198,12 +218,17 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Tracks the broader landscape; judges when to adopt versus wait.</li>
+          <li>Tracks the broader landscape; judges when to adopt, wait, or retire, and brings proven options to the team.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Strong, well-argued opinions on technologies and their place at Artsy.</li>
+          <li>Strong, well-argued opinions on technologies and their place at Artsy; drives adoption or retirement across teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Anticipates industry shifts and positions Artsy's platform ahead of them.</li>
         </ul>
       </td>
     </tr>
@@ -221,6 +246,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Scope of impact</td>
@@ -241,12 +267,17 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Drives change across the whole team.</li>
+          <li>Drives change across the whole team and into adjacent teams.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Drives change across multiple teams.</li>
+          <li>Drives change across multiple teams and the shared platform.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives change across the full Product, Data, Design, and Engineering (PDDE) organization.</li>
         </ul>
       </td>
     </tr>
@@ -272,15 +303,22 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Turns product and design specs into well-sequenced tasks with clear context.</li>
-          <li>Proposes product and infrastructure improvements to the PM, occasionally entirely new ideas.</li>
-          <li>Accelerates the team with technical plans, spikes, and proofs of concept.</li>
-          <li>Watches Artsy-wide architecture and drives change when needed.</li>
+          <li>Proposes product and infrastructure improvements to the PM, backed by customer and business insight.</li>
+          <li>Accelerates the team with technical plans, spikes, proofs of concept, and better tooling.</li>
+          <li>Drives architecture changes beyond the team when needed.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Proposes larger product roadmap changes and advocates for them convincingly.</li>
+          <li>Shapes the product and platform roadmap with ideas grounded in customer and business understanding.</li>
+          <li>Removes toil and multiplies velocity for many teams through tooling and platform investment.</li>
           <li>Bonus: promotes Artsy's engineering brand (writing, speaking, open source).</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Shapes the organization's roadmap and investment priorities with leadership.</li>
+          <li>Builds Artsy's engineering reputation externally.</li>
         </ul>
       </td>
     </tr>
@@ -301,12 +339,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Leads multi-month initiatives, such as introducing new technology, coordinating workstreams across the team.</li>
+          <li>Leads multi-month initiatives spanning several systems or teams, such as a new technology or a migration.</li>
+          <li>Ties initiatives to business metrics and reports on results.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Visibly moves engineering or product top-line metrics.</li>
+          <li>Repeatedly moves product or business top-line metrics across multiple teams.</li>
+          <li>Leads the organization's largest migrations and platform shifts to completion.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Accountable for the outcomes of org-wide, multi-quarter initiatives.</li>
+          <li>Unlocks new business capabilities through technology.</li>
         </ul>
       </td>
     </tr>
@@ -324,6 +370,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Team influence</td>
@@ -348,11 +395,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Organizes retrospectives and team discussions.</li>
-          <li>Makes the team more effective, driving change without formal authority.</li>
+          <li>Organizes retrospectives and team discussions; makes the team more effective, driving change without formal authority.</li>
+          <li>Role model for the team's standards and ways of working.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Improves how multiple teams work together.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Shapes how the whole engineering organization works.</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td>Engineering influence</td>
@@ -375,18 +431,24 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
+          <li>Mentors engineers beyond their own team.</li>
           <li>Runs technical interviews well: mitigates bias, assesses clearly, represents Artsy.</li>
-          <li>Shapes team-wide culture (events, rituals).</li>
-          <li>Occasionally sets up internal training.</li>
+          <li>Shapes team-wide culture (events, rituals); sets up internal training and knowledge sharing.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Multiplies others by facilitating cross-team work.</li>
+          <li>Multiplies others: facilitates cross-team work, mentors senior engineers, fills knowledge gaps with training.</li>
           <li>Sought out across engineering for design input, review, and guidance.</li>
-          <li>Takes responsibility for culture and morale.</li>
-          <li>Identifies knowledge gaps; sets up training programs.</li>
+          <li>Takes responsibility for engineering culture and morale.</li>
           <li>Shapes hiring strategy, improves the interview process, and sells Artsy to candidates.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Recognized technical leader across PDDE; the tie-breaker on contested technical questions.</li>
+          <li>Develops the next generation of staff engineers.</li>
+          <li>Shapes the organization's hiring bar and leveling.</li>
         </ul>
       </td>
     </tr>
@@ -407,12 +469,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Proactively partners with PM, Data, Design, and business stakeholders across teams to drive outcomes.</li>
+          <li>Knows the customers and business context behind the team's work well enough to make tradeoffs.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted technical advisor to PMs and business stakeholders; shares context to steer ambiguous initiatives.</li>
-          <li>Represents all of engineering to non-technical stakeholders and leadership.</li>
+          <li>Trusted advisor to product and business leaders; shapes ambiguous initiatives from the start.</li>
+          <li>Understands the business model, customers, and key metrics; speaks to them fluently.</li>
+          <li>Represents all of engineering to leadership.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Peer to leaders across PDDE in shaping strategy.</li>
+          <li>Translates business strategy into technical strategy, and back.</li>
         </ul>
       </td>
     </tr>
@@ -433,14 +503,21 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Assumes positive intent; models empathetic communication.</li>
-          <li>Presents the team's work to non-technical audiences.</li>
+          <li>Writes proposals, plans, and updates that others can act on without a meeting.</li>
+          <li>Presents the team's work to non-technical audiences and leadership.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Unambiguous; main points land.</li>
-          <li>Encourages ideas and redirects them constructively.</li>
-          <li>Handles emotion and defensiveness graciously.</li>
+          <li>Unambiguous, concise, and persuasive with any audience, including executives.</li>
+          <li>Writes the documents that align teams: strategies, proposals, postmortems.</li>
+          <li>Encourages ideas and redirects them constructively; handles emotion and defensiveness graciously.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Communicates technical strategy so the whole organization understands and acts on it.</li>
+          <li>Represents Artsy engineering externally.</li>
         </ul>
       </td>
     </tr>
@@ -458,6 +535,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Oversight</td>
@@ -484,14 +562,22 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Runs with things with little supervision.</li>
+          <li>Runs multi-month initiatives with little supervision; manager checks in on outcomes, not tasks.</li>
+          <li>Sets the team's technical priorities in line with business goals.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Understands the Artsy business; decides based on its direction.</li>
-          <li>Sets short-to-medium-term technical direction; influences business direction.</li>
+          <li>Understands Artsy's business model, customers, and economics; decides based on them.</li>
+          <li>Sets medium-term technical direction for multiple teams; influences business direction.</li>
+          <li>Self-directs toward the highest-leverage problems across teams.</li>
           <li>Spreads understanding of business priorities and how the work fits the bigger picture.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Operates with the autonomy of a senior leader; accountable for org-wide technical direction.</li>
+          <li>Partners with leadership on business strategy.</li>
         </ul>
       </td>
     </tr>
@@ -507,11 +593,20 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Solves problems outside their focus area; interprets the role broadly.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Drives org-level change: spots a critical need, forms a working group, sees it through.</li>
-          <li>Coordinates multi-person technical projects; delegates and holds people accountable.</li>
+          <li>Identifies the team's most important problems and starts on them without being asked.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives org-level change: spots a critical need, rallies people, sees it through to completion.</li>
+          <li>Leads multi-team technical projects; delegates and holds people accountable for results.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Initiates and lands org-wide shifts, such as platform consolidation or new capabilities, with lasting results.</li>
         </ul>
       </td>
     </tr>
@@ -540,7 +635,12 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Brings substantial topics with action plans ready for sign-off.</li>
+          <li>Partners with their manager as a peer on org priorities; brings action plans, not just problems.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Peer to engineering leadership on org strategy, structure, and priorities.</li>
         </ul>
       </td>
     </tr>
