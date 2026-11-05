@@ -301,7 +301,11 @@ To help with the visualisation of the ladder we have created this visual, inspir
     </tr>
     <tr>
       <td>Team and platform impact</td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Improves the docs, tests, and setup they touch; leaves it better than they found it.</li>
+        </ul>
+      </td>
       <td>
         <ul>
           <li>Improves shared tools and automates repetitive steps beyond immediate product work.</li>
