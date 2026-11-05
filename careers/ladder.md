@@ -39,7 +39,7 @@ Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff
 
 - Engineer 1 (IC2): Focuses on being an effective individual contributor.
 - Engineer 2 (IC3): Is an effective team member.
-- Senior Engineer 1 (IC4): Consistently drives change and impact across a significant portion of their product team.
+- Senior Engineer 1 (IC4): Consistently drives change and impact across a significant portion of their team.
 - Senior Engineer 2 (IC5): Consistently drives change and impact across their whole team and into adjacent teams.
 - Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
 - Senior Staff Engineer (IC7): Drives change and impact across the full Product, Data, Design, and Engineering (PDDE) organization.
@@ -304,7 +304,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
-          <li>Proposes product and infrastructure improvements to the PM, backed by customer and business insight.</li>
+          <li>Proposes product and infrastructure improvements backed by customer and business insight, and leads them when best placed to.</li>
           <li>Accelerates the team with technical plans, spikes, proofs of concept, and better tooling.</li>
           <li>Drives architecture changes beyond the team when needed.</li>
         </ul>
@@ -455,21 +455,27 @@ To help with the visualisation of the ladder we have created this visual, inspir
     </tr>
     <tr>
       <td>Cross-functional collaboration</td>
-      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Collaborates well with engineers and cross-functional partners (PM, Design, Data).</li>
-          <li>Shapes scope and tradeoffs for small-to-medium features with the PM, adjusting as they learn.</li>
+          <li>Learns how product, design, data, and the business shape the team's work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted by PM, Data, and Design to ship reliably, decide technically, and partner on explorations.</li>
+          <li>Collaborates well with engineers and partners across product, design, data, and the business.</li>
+          <li>Shapes scope and tradeoffs for small-to-medium features with partners, adjusting as they learn.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Proactively partners with PM, Data, Design, and business stakeholders across teams to drive outcomes.</li>
+          <li>Trusted by partners across functions to ship reliably, decide technically, and explore together.</li>
+          <li>Contributes in adjacent areas (product thinking, design, data) when the work needs it.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Proactively partners across functions and teams to drive outcomes.</li>
+          <li>Leads efforts spanning product, design, data, and engineering when best placed to, regardless of title.</li>
           <li>Knows the customers and business context behind the team's work well enough to make tradeoffs.</li>
         </ul>
       </td>
