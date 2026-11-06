@@ -11,7 +11,7 @@ This document is open and evolving. We encourage you to submit issues or start a
 
 ## Tracks
 
-The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC8) and manager track (M2–M6). The manager track is available to engineers who have achieved an "IC5 Senior Engineer" level on the individual contributor ladder.
+The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC7) and manager track (M2–M6). The manager track is available to engineers who have reached Senior Engineer 2 (IC5) on the individual contributor ladder.
 
 | Individual Contributor | Artsy IC Level | Artsy M Level | Manager                        |
 | ---------------------- | -------------- | ------------- | ------------------------------ |
@@ -22,37 +22,34 @@ The Engineering Ladder encapsulates two tracks—an individual contributor (IC2�
 | Senior Engineer 2      | IC5            | M3            | Engineering Manager 2          |
 | Staff Engineer         | IC6            | M4            | Senior Engineering Manager     |
 | Senior Staff Engineer  | IC7            | M5            | Director of Engineering        |
-| Principal Engineer     | IC8            | M6            | Senior Director of Engineering |
+|                        |                | M6            | Senior Director of Engineering |
 
 ## Individual Contributors
 
-Individual contributor engineers define a "maker" role at Artsy where a person is responsible for writing code on a regular basis and has no direct reports. As an individual contributor engineer grows at Artsy the scale and impact of the code they write and systems they maintain is expected to increase.
+Individual contributors build and operate what we ship and have no direct reports. As they grow, the scale of the outcomes they own and the systems they shape increases: the scope of direct impact widens, and so does the sphere of influence. Increased mastery is necessary but not sufficient to expand impact.
 
-From one level to another, the scope of direct impact gradually increases and so does the sphere of influence. Increased mastery is a necessary condition but isn't sufficient to expand impact.
+At every level we expect:
 
-Production is what counts. We celebrate what reaches end users, or what enables that, and judge impact by outcomes rather than output. At every level, engineers are expected to be proactive and to own what they ship end-to-end: quality, operations, side effects, and follow-ups. Technology changes fast, so we expect a similar pace of learning and growth: we value curiosity and breadth over a fixed profile or toolset. Our environment is complex and our team is lean, so we value systems thinking, simplicity, and repeatable, robust workflows that let us move quickly and experiment safely.
-
-```
-Scope of impact:     Self     >        Team          >  Teams  > Org
-Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff
-```
+- **Outcomes over output.** Production is what counts. We celebrate what reaches end users, or what enables that. Engineers are proactive and own what they ship end-to-end: quality, operations, side effects, and follow-ups.
+- **Learning and growth.** Technology changes fast, so we expect a similar pace of learning. We value curiosity and breadth over a fixed profile or toolset.
+- **Systems thinking.** Our environment is complex and our team is lean, so we value simplicity and repeatable, robust workflows that let us move quickly and experiment safely.
 
 ### tl;dr
 
-- Engineer 1 (IC2): Focuses on being an effective individual contributor.
-- Engineer 2 (IC3): Is an effective team member.
-- Senior Engineer 1 (IC4): Consistently drives change and impact across a significant portion of their team.
-- Senior Engineer 2 (IC5): Consistently drives change and impact across their whole team and into adjacent teams.
+- Engineer 1 (IC2): Delivers effectively on their own work.
+- Engineer 2 (IC3): An effective, self-directed team member.
+- Senior Engineer 1 (IC4): Drives change and impact across a significant portion of their team.
+- Senior Engineer 2 (IC5): Drives change and impact across their whole team and into adjacent teams.
 - Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
 - Senior Staff Engineer (IC7): Drives change and impact across the full Product, Data, Design, and Engineering (PDDE) organization.
 
-_Note: This ladder is heavily inspired by [Better's Technical Career Ladder](https://better.engineering/technical-career-ladder/) and [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder), which we believe have the appropriate levels of specificity to enable meaningful career development conversations._
+_Note: This ladder was originally based on [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder)._
 
 ### Evaluation criteria
 
 - Knowledge Leadership
-  - Level of knowledge in a specific business area
-  - Breadth and depth of technical and soft skills
+  - Depth in their areas and breadth across the stack, product, and business
+  - Technical and soft skills
 - Impact
   - Nature and impact of problems solved and decisions made
   - Value delivered to the business and team
@@ -60,18 +57,19 @@ _Note: This ladder is heavily inspired by [Better's Technical Career Ladder](htt
   - Nature and level of influence on projects, strategy, and internal and external contacts
   - Effect on people around you and team dynamics
 - Discretion
-  - Nature of guidance received
+  - Degree of autonomy and nature of guidance received
   - Nature of guidance provided to others
-
-### Bragging Document
-
-It can be helpful to maintain a bragging document to really understand the ladder and also to get your work recognized. Julia Evans has put it really well in her [blog post](https://jvns.ca/blog/brag-documents/) explaining that neither you nor your manager will remember everything you did. To help you track your work and also get alignment with your manager on where you are standing in terms of performance you can use this [template](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) as a base for your bragging. It also contains some real world bragging examples of fellow Artsy engineers.
 
 ### Visualisation
 
-To help with the visualisation of the ladder we have created this visual, inspired by [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/). It is not perfect but it allows for a quick overview of the levels in terms of impact as well as ownership. We wanted to show that each level encompasses the previous levels and there is flexibility in how to interpret and operate on each level based on individual interests. As mentioned in the linked article "...someone might operate at a higher level of ownership in a smaller scope or at a smaller level of ownership at a larger scope, or somewhere in between. Of course, there is value in growing in both dimensions, but it is more common to stretch in one direction or the other at any given point."
+Each level encompasses the previous ones, and there is flexibility in how to operate at each: someone might take more ownership in a smaller scope, or less ownership in a larger scope. The visual below, inspired by [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/), shows this. It predates the Senior Staff level.
 
 <img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
+
+### Resources
+
+- [Company-wide framework 🔑](https://docs.google.com/spreadsheets/d/1rw7wEUvigrD_0Vb50Bzz35BQxo58tFwHhDJAS7v5pLU/edit?gid=1253823157#gid=1253823157) for levels and titles.
+- Keep a [brag document](https://jvns.ca/blog/brag-documents/): neither you nor your manager will remember everything you did. This [template 🔑](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) includes real examples from Artsy engineers.
 
 ### Knowledge Leadership
 
@@ -117,7 +115,6 @@ To help with the visualisation of the ladder we have created this visual, inspir
           <li>Effective across more than one stack or layer.</li>
           <li>Sees the platform as a system: dependencies, failure modes, and side effects across teams.</li>
           <li>Advanced grasp of security, performance, scalability, and reliability; makes room to invest in them.</li>
-          <li>Leaves systems better than found; makes it easier for others to contribute.</li>
         </ul>
       </td>
       <td>
@@ -180,7 +177,6 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Readable, tested code without obvious bugs.</li>
-          <li>Makes time for small, file-level refactors.</li>
         </ul>
       </td>
       <td>
@@ -270,12 +266,12 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>Scope of impact</td>
       <td>
         <ul>
-          <li>Self: an effective individual contributor.</li>
+          <li>Own work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Team: an effective team member.</li>
+          <li>Own team.</li>
         </ul>
       </td>
       <td>
@@ -538,7 +534,6 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Communicates technical strategy so the whole organization understands and acts on it.</li>
-          <li>Represents Artsy engineering externally.</li>
         </ul>
       </td>
     </tr>
@@ -589,8 +584,7 @@ To help with the visualisation of the ladder we have created this visual, inspir
       </td>
       <td>
         <ul>
-          <li>Understands Artsy's business model, customers, and economics; decides based on them.</li>
-          <li>Sets medium-term technical direction for multiple teams; influences business direction.</li>
+          <li>Sets medium-term technical direction for multiple teams, grounded in the business; influences business direction.</li>
           <li>Self-directs toward the highest-leverage problems across teams.</li>
           <li>Spreads understanding of business priorities and how the work fits the bigger picture.</li>
         </ul>
@@ -598,7 +592,6 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>
         <ul>
           <li>Operates with the autonomy of a senior leader; accountable for org-wide technical direction.</li>
-          <li>Partners with leadership on business strategy.</li>
         </ul>
       </td>
     </tr>
