@@ -15,7 +15,6 @@ The Engineering Ladder encapsulates two tracksâ€”an individual contributor (IC2â
 
 | Individual Contributor | Artsy IC Level | Artsy M Level | Manager                        |
 | ---------------------- | -------------- | ------------- | ------------------------------ |
-| Intern                 | Intern         |               |                                |
 | Engineer 1             | IC2            |               |                                |
 | Engineer 2             | IC3            |               |                                |
 | Senior Engineer 1      | IC4            | M2            | Engineering Manager 1          |
