@@ -670,7 +670,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
 
 ## Engineering Management
 
-A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and/or delivery management: any non-coding work that helps the team ship faster, with better quality, and with more impact. Managers shape opportunities into discrete initiatives or experiments, bringing their mix of product context and technical insight, build alongside their teams, and hold engineers to end-to-end ownership of outcomes. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
+A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and delivery management. Managers shape opportunities into discrete initiatives or experiments, bringing their mix of product context and technical insight, improve the systems around their teams, and hold engineers to end-to-end ownership of outcomes. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
 
 ### Levels at a glance
 
@@ -721,7 +721,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Optimizes engineer hiring across pipelines.</li>
+          <li>Has improved engineer hiring across pipelines: time to fill, quality, or diversity.</li>
           <li>Owns an engineering manager hiring pipeline with manager support.</li>
         </ul>
       </td>
@@ -740,7 +740,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>Coaching and growth</td>
       <td>
         <ul>
-          <li>Manages Engineer 1 through Senior Engineer 1; ensures reports have the skills their team needs and grow toward the next level.</li>
+          <li>Manages engineers up to Senior Engineer 1; reports have the skills their team needs and a path to the next level.</li>
           <li>Runs effective 1:1s and development conversations; participates in calibration.</li>
           <li>Connects reports' work to OKRs and company goals.</li>
           <li>Sets each report concrete growth goals, such as shipping in an unfamiliar system or adopting and sharing a new workflow.</li>
@@ -748,8 +748,8 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Coaches senior engineers in line with team goals.</li>
-          <li>Helps engineers find their strengths and lean into them.</li>
+          <li>Coaches senior engineers; their growth shows in team results.</li>
+          <li>Reports can name their strengths and do work that uses them.</li>
           <li>Creates regular chances for the team to hear from customers and learn the business.</li>
           <li>Expects curiosity and experimentation; recognizes autonomy, learning, and collaboration in feedback and calibration.</li>
         </ul>
@@ -757,19 +757,19 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>
         <ul>
           <li>Starts managing engineering managers.</li>
-          <li>Grows senior and staff engineers into multipliers for their teams.</li>
+          <li>Has grown senior and staff engineers into multipliers for their teams.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Coaches engineering managers to be effective communicators and managers of people.</li>
-          <li>Ensures engineering managers manage their teams toward results.</li>
+          <li>Engineering manager reports' teams deliver results.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Manages Directors and engineering managers; grows engineering leaders.</li>
-          <li>Balances direction and empowerment so teams make decisions aligned with company and engineering strategy.</li>
+          <li>Teams make decisions aligned with company and engineering strategy without escalating.</li>
         </ul>
       </td>
     </tr>
@@ -813,8 +813,8 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>
         <ul>
           <li>Reports consistently deliver high-quality work.</li>
-          <li>Builds alongside the team, especially tools that remove toil or improve velocity.</li>
-          <li>Monitors team health and delivery.</li>
+          <li>Improves the systems around the team: tools, processes, patterns, and the obstacles that slow it down.</li>
+          <li>Tracks team health and delivery; raises problems early.</li>
         </ul>
       </td>
       <td>
@@ -822,15 +822,14 @@ A manager's role at Artsy balances people management with team delivery. As a pe
           <li>Shapes opportunities into discrete initiatives or experiments, bringing product context and technical insight.</li>
           <li>Works with the team to meet its goals; measurably accelerates delivery and impact over the quarter.</li>
           <li>Removes busywork so engineers spend their time shipping, with autonomy over how.</li>
-          <li>Runs the team in the open and asynchronously by default; adds meetings only when they earn their place.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Leads teams through ambiguity and complex issues; aligns strategy with company priorities.</li>
+          <li>Has led teams through ambiguous, complex situations to results aligned with company priorities.</li>
           <li>Measurably accelerates delivery and impact across multiple teams.</li>
           <li>Expects more impact per person and wider scope from each team; invests in tooling that removes toil across teams.</li>
-          <li>Pushes for user-focused impact and urgency; experiments with ways to be more efficient.</li>
+          <li>Teams show urgency and user focus; has run experiments in how they work and kept what worked.</li>
         </ul>
       </td>
       <td>
@@ -842,7 +841,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Guides leaders to set ambitious goals and keep improving how quickly, effectively, and healthily they execute.</li>
+          <li>Leaders under them set ambitious goals and improve execution speed, quality, and health quarter over quarter.</li>
           <li>Drives execution of company-wide initiatives.</li>
           <li>Sets engineering's operating model; accountable for its cost and output against company goals.</li>
         </ul>
@@ -877,7 +876,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Leads some engineering-wide improvements.</li>
+          <li>Has led at least one engineering-wide improvement.</li>
           <li>Spreads quality and delivery practices between teams.</li>
         </ul>
       </td>
@@ -888,7 +887,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Proactively identifies and drives engineering-wide improvements.</li>
+          <li>Identifies engineering-wide problems before others raise them and drives the fixes.</li>
         </ul>
       </td>
       <td>&nbsp;</td>
@@ -913,53 +912,39 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>
         <ul>
           <li>Gets high-quality feedback on reports from partners and teammates.</li>
+          <li>Active in the engineering manager community and its forums.</li>
+          <li>Identifies team staffing needs.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Strong partnership with product; gives feedback on team strategy.</li>
+          <li>Partners treat them as a thought partner on team strategy.</li>
           <li>Drives team-wide improvements with partners.</li>
           <li>Uses partner input to make staffing decisions that balance business needs and reports' growth.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Strong collaboration with Product &amp; Technology leadership.</li>
-          <li>Influences partners and senior engineers to drive improvements across teams.</li>
+          <li>Works directly with Product &amp; Technology leadership; brought in on decisions affecting their teams.</li>
+          <li>Has driven improvements across teams by influencing partners and senior engineers, not by authority.</li>
           <li>Understands the business model and economics well enough to propose where people and spend go.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Drives Product &amp; Technology changes with its leadership team.</li>
-          <li>Builds a network across the company to understand its business needs.</li>
+          <li>Has working relationships across the company and can explain each area's business needs.</li>
           <li>Gives feedback on and influences company strategy.</li>
           <li>Writes the strategy and operating documents their organization runs on.</li>
+          <li>Participates in cross-org leadership forums and decisions.</li>
+          <li>Delegates; their impact comes through others' work rather than their own.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Builds collaboration with organizations outside Product &amp; Technology.</li>
+          <li>Has standing partnerships with organizations outside Product &amp; Technology.</li>
         </ul>
       </td>
-    </tr>
-    <tr>
-      <td>Leadership community</td>
-      <td>
-        <ul>
-          <li>Active in the engineering manager community and its forums.</li>
-          <li>Identifies team staffing needs.</li>
-        </ul>
-      </td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>
-        <ul>
-          <li>Active in cross-org leadership.</li>
-          <li>Delegates to increase impact through others.</li>
-        </ul>
-      </td>
-      <td>&nbsp;</td>
     </tr>
   </tbody>
 </table>
@@ -1002,7 +987,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>
         <ul>
           <li>Influences company strategy and results through leadership input and ownership of key business operations.</li>
-          <li>Develops new ideas, solutions, and market opportunities from expertise and business understanding.</li>
+          <li>Has brought the company new solutions or market opportunities from technical expertise and business understanding.</li>
         </ul>
       </td>
     </tr>
