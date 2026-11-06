@@ -11,7 +11,7 @@ This document is open and evolving. We encourage you to submit issues or start a
 
 ## Tracks
 
-The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC7) and manager track (M2–M6). The manager track is available to engineers who have reached Senior Engineer 2 (IC5) on the individual contributor ladder.
+The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC8) and manager track (M2–M6). The manager track is available to engineers who have reached Senior Engineer on the individual contributor ladder.
 
 | Individual Contributor | Artsy IC Level | Artsy M Level | Manager                        |
 | ---------------------- | -------------- | ------------- | ------------------------------ |
@@ -22,7 +22,7 @@ The Engineering Ladder encapsulates two tracks—an individual contributor (IC2�
 | Senior Engineer 2      | IC5            | M3            | Engineering Manager 2          |
 | Staff Engineer         | IC6            | M4            | Senior Engineering Manager     |
 | Senior Staff Engineer  | IC7            | M5            | Director of Engineering        |
-|                        |                | M6            | Senior Director of Engineering |
+| Principal Engineer     | IC8            | M6            | Senior Director of Engineering |
 
 ## Individual Contributors
 
@@ -34,20 +34,20 @@ At every level we expect:
 - **Learning and growth.** Technology changes fast, so we expect a similar pace of learning. We value curiosity and breadth over a fixed profile or toolset.
 - **Systems thinking.** Our environment is complex and our team is lean, so we value simplicity and repeatable, robust workflows that let us move quickly and experiment safely.
 
-### tl;dr
+### Levels at a glance
 
 - Engineer 1 (IC2): Delivers effectively on their own work.
 - Engineer 2 (IC3): An effective, self-directed team member.
 - Senior Engineer 1 (IC4): Drives change and impact across a significant portion of their team.
 - Senior Engineer 2 (IC5): Drives change and impact across their whole team and into adjacent teams.
 - Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
-- Senior Staff Engineer (IC7): Drives change and impact across the full Product, Data, Design, and Engineering (PDDE) organization.
+- Senior Staff Engineer (IC7): Drives change and impact across the full Product & Technology organization.
 
 _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder)._
 
 ### Evaluation criteria
 
-- Knowledge Leadership
+- Knowledge
   - Depth in their areas and breadth across the stack, product, and business
   - Technical and soft skills
 - Impact
@@ -71,12 +71,12 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
 - [Company-wide framework 🔑](https://docs.google.com/spreadsheets/d/1rw7wEUvigrD_0Vb50Bzz35BQxo58tFwHhDJAS7v5pLU/edit?gid=1253823157#gid=1253823157) for levels and titles.
 - Keep a [brag document](https://jvns.ca/blog/brag-documents/): neither you nor your manager will remember everything you did. This [template 🔑](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) includes real examples from Artsy engineers.
 
-### Knowledge Leadership
+### Knowledge
 
 <table class="data-table">
   <tbody>
     <tr>
-      <td class="border-top">Knowledge leadership</td>
+      <td class="border-top">Knowledge</td>
       <td class="border-top">Engineer 1</td>
       <td class="border-top">Engineer 2</td>
       <td class="border-top">Senior Engineer 1</td>
@@ -291,7 +291,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Drives change across the full Product, Data, Design, and Engineering (PDDE) organization.</li>
+          <li>Drives change across the full Product & Technology organization.</li>
         </ul>
       </td>
     </tr>
@@ -458,7 +458,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Recognized technical leader across PDDE; the tie-breaker on contested technical questions.</li>
+          <li>Recognized technical leader across Product & Technology; the tie-breaker on contested technical questions.</li>
           <li>Grows the next staff engineers; shapes the hiring bar and leveling.</li>
         </ul>
       </td>
@@ -498,7 +498,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Peer to leaders across PDDE in shaping strategy.</li>
+          <li>Peer to leaders across Product & Technology in shaping strategy.</li>
           <li>Translates business strategy into technical strategy, and back.</li>
         </ul>
       </td>
