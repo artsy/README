@@ -88,7 +88,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>Technical understanding</td>
       <td>
         <ul>
-          <li>Broad CS fundamentals.</li>
+          <li>Applies CS fundamentals (data structures, databases, client/server, networking) in everyday work.</li>
           <li>Learns Artsy conventions (design system, Tech Radar).</li>
           <li>Ships code all the way to production.</li>
           <li>Uses basic debugging, error-reporting, and monitoring tools.</li>
@@ -103,31 +103,31 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Deep in own area; familiar with shared systems.</li>
+          <li>Go-to person for their area; changes shared systems with little help.</li>
           <li>Troubleshoots end-to-end with data, logs, and metrics.</li>
           <li>Designs for security, performance, and scalability across systems.</li>
-          <li>Understands how the systems they touch interact and fail.</li>
+          <li>Anticipates failure modes and side effects of their changes in designs and reviews.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Knows production infrastructure end-to-end; regularly improves testing, deployment, monitoring, and alerting.</li>
-          <li>Effective across more than one stack or layer.</li>
-          <li>Sees the platform as a system: dependencies, failure modes, and side effects across teams.</li>
-          <li>Advanced grasp of security, performance, scalability, and reliability; makes room to invest in them.</li>
+          <li>Has shipped and operated changes in more than one stack or layer.</li>
+          <li>Spots cross-team dependencies, failure modes, and side effects early, and plans around them.</li>
+          <li>Finds and fixes security, performance, scalability, and reliability problems before they surface; gets that work on the roadmap.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Recognized expert in several domains; effective across the entire stack and multiple platforms.</li>
+          <li>Go-to expert in several domains; has shipped and operated changes across the stack and on multiple platforms.</li>
           <li>Builds, operates, and evolves the complex, large-scale systems others build on.</li>
-          <li>Designs for resilience so teams can experiment safely.</li>
+          <li>Puts in place the guardrails (isolation, rollback, observability) that let teams experiment safely.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Authority on the platform's architecture across all stacks and products.</li>
-          <li>Takes on the organization's hardest technical problems.</li>
+          <li>The reference on platform architecture across all stacks and products; others check major decisions with them.</li>
+          <li>Takes on and resolves the organization's hardest technical problems.</li>
         </ul>
       </td>
     </tr>
@@ -136,32 +136,32 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>
         <ul>
           <li>Builds APIs, tests, and components from examples or with guidance.</li>
-          <li>Knows when to take shortcuts and when to pay them back.</li>
+          <li>Flags the shortcuts they take and follows up to pay them back.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Balances shipping against investing.</li>
+          <li>Makes and explains ship-versus-invest calls on their own work.</li>
           <li>Picks the right layer or system for a need; prefers simple, proven solutions.</li>
           <li>Designs small-to-medium features within one application.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Sound build-vs-buy judgment within a service.</li>
+          <li>Makes build-versus-buy calls within a service that hold up.</li>
           <li>Chooses approaches consistent with Artsy's technical direction.</li>
           <li>Designs medium-to-large features across system boundaries; articulates tradeoffs against alternatives.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted to think through every aspect of a problem; weighs input and decides.</li>
-          <li>Makes and socializes decisions that cross team boundaries.</li>
+          <li>Owns design decisions for the team's larger initiatives; seeks input, decides, documents the reasoning.</li>
+          <li>Makes cross-team decisions and writes them up so other teams can act.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Shapes engineering's technical roadmap and architecture; anticipates org-level technical issues.</li>
+          <li>Authors the technical roadmap and major architecture decisions; names org-level risks before they become incidents.</li>
           <li>Weighs business impact, cost, and risk; chooses the simplest approach that serves the whole platform.</li>
         </ul>
       </td>
@@ -176,14 +176,14 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>Code quality</td>
       <td>
         <ul>
-          <li>Readable, tested code without obvious bugs.</li>
+          <li>Readable, tested code that rarely needs fixes after merge.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Correct, idiomatic code, mergeable with minimal guidance.</li>
+          <li>Correct, idiomatic pull requests that merge after few review rounds.</li>
           <li>Makes time for straightforward refactors.</li>
-          <li>Uses tests, QA, and monitoring to gain confidence, not out of obligation.</li>
+          <li>Chooses the tests, QA, and monitoring that fit each change, and can say what each gives them.</li>
         </ul>
       </td>
       <td>
@@ -193,18 +193,18 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Sets and holds the team's quality bar: testing, performance, readability, and shared tech debt.</li>
+          <li>Sets and enforces the team's quality bar in review and planning; drives down shared tech debt.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Track record of sweeping stability, performance, and scalability gains across services.</li>
-          <li>Reduces complexity and cost across the platform; retires what no longer earns its keep.</li>
+          <li>Measurable stability, performance, or scalability gains across several services.</li>
+          <li>Has retired or consolidated systems, cutting platform complexity and cost.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Raises the quality bar for the whole organization through standards, tooling, and example.</li>
+          <li>Standards and tooling they introduced are in use across the organization.</li>
         </ul>
       </td>
     </tr>
@@ -212,7 +212,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>Learning and growth</td>
       <td>
         <ul>
-          <li>Curious: seeks out new product areas and technologies; learns quickly from code, docs, and teammates.</li>
+          <li>Ramps up quickly on new areas of the codebase and product; asks good questions.</li>
         </ul>
       </td>
       <td>
@@ -223,26 +223,26 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Current on the landscape within their area; evaluates new technology responsibly, or chooses to stay put.</li>
-          <li>Deliberately broadens across stacks and systems; moves where the need is.</li>
+          <li>Evaluates new technology in their area with a written assessment, or makes the case to stay put.</li>
+          <li>Has taken on work in an unfamiliar stack or system within the past year.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Tracks the broader landscape; judges when to adopt, wait, or retire, and brings proven options to the team.</li>
-          <li>Keeps pace with fast-changing tools; teaches what they learn.</li>
+          <li>Adopts new tools and workflows as they emerge; teaches them through demos, docs, or pairing.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Strong, well-argued opinions on technologies and their place at Artsy; drives adoption or retirement across teams.</li>
-          <li>Models fast learning across domains; sets the example for a curious engineering culture.</li>
+          <li>Has driven adoption or retirement of a technology across teams, with a written rationale.</li>
+          <li>Regularly works in new domains and shares what they learn across engineering.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Anticipates industry shifts and positions Artsy's platform ahead of them.</li>
-          <li>Grows the organization's capacity to learn and adapt.</li>
+          <li>Establishes practices (training, forums, experimentation time) that raise the organization's pace of learning.</li>
         </ul>
       </td>
     </tr>
@@ -317,20 +317,20 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
         <ul>
           <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
           <li>Proposes product and infrastructure improvements backed by customer and business insight, and leads them when best placed to.</li>
-          <li>Accelerates the team: technical plans, spikes, tooling, and workflows that compound.</li>
+          <li>Speeds up the team with plans, spikes, tooling, and workflows the team keeps using.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Shapes the product and platform roadmap with ideas grounded in customer and business understanding.</li>
-          <li>Multiplies velocity across teams: removes toil, invests in the platform, spreads better methods.</li>
+          <li>Ideas they proposed are on the product or platform roadmap, backed by customer and business evidence.</li>
+          <li>Tooling, platform work, or methods they introduced are used by multiple teams and reduce toil.</li>
           <li>Bonus: promotes Artsy's engineering brand (writing, speaking, open source).</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Shapes the organization's roadmap and investment priorities with leadership.</li>
-          <li>Builds Artsy's engineering reputation externally.</li>
+          <li>Represents Artsy engineering externally: talks, writing, open source, partnerships.</li>
         </ul>
       </td>
     </tr>
@@ -348,7 +348,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Delivers significant business value toward team goals.</li>
+          <li>Regularly delivers work that moves the team's goals, and can point to the results.</li>
           <li>Leads month-scale initiatives involving 2–3 engineers or high complexity.</li>
           <li>Starts from the problem; breaks it into incremental, value-first steps, refining with partners.</li>
           <li>Owns outcomes end-to-end: quality, operations, side effects, and follow-ups.</li>
@@ -369,7 +369,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>
         <ul>
           <li>Accountable for the outcomes of org-wide, multi-quarter initiatives.</li>
-          <li>Unlocks new business capabilities through technology.</li>
+          <li>Has delivered technology that opened a new business capability or market.</li>
         </ul>
       </td>
     </tr>
@@ -393,7 +393,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>Team influence</td>
       <td>
         <ul>
-          <li>Builds relationships; participates in team rituals.</li>
+          <li>Participates in team rituals; known and trusted by teammates.</li>
           <li>Works in the open: clear, timely progress updates in shared channels.</li>
           <li>Takes part in code review, QA, and releases.</li>
         </ul>
@@ -405,25 +405,25 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Suggests process changes.</li>
+          <li>Proposes process changes, some of which the team adopts.</li>
           <li>Owns retro action items.</li>
           <li>Facilitates team ceremonies.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Organizes retrospectives and team discussions; makes the team more effective, driving change without formal authority.</li>
-          <li>Role model for the team's standards and ways of working.</li>
+          <li>Organizes retrospectives and team discussions; has changed how the team works without formal authority.</li>
+          <li>Their work is the example others point to for the team's standards.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Improves how multiple teams work together.</li>
+          <li>Has changed how multiple teams work together: shared processes, interfaces, or rituals.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Shapes how the whole engineering organization works.</li>
+          <li>Org-wide processes, standards, or forums trace back to them.</li>
         </ul>
       </td>
     </tr>
@@ -452,7 +452,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
         <ul>
           <li>Multiplies others: facilitates cross-team work, mentors senior engineers, fills knowledge gaps with training.</li>
           <li>Sought out across engineering for design input, review, and guidance.</li>
-          <li>Takes responsibility for engineering culture and morale.</li>
+          <li>Notices engineering culture and morale problems and leads the fixes.</li>
           <li>Shapes hiring and the interview process; sells Artsy to candidates.</li>
         </ul>
       </td>
@@ -472,7 +472,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Collaborates well with engineers and partners across product, design, data, and the business.</li>
+          <li>Works directly with product, design, data, and business partners; they get what they need from them.</li>
           <li>Shapes scope and tradeoffs for small-to-medium features with partners, adjusting as they learn.</li>
         </ul>
       </td>
@@ -484,15 +484,15 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Proactively partners across functions and teams to drive outcomes.</li>
+          <li>Brings in partners from other functions and teams early, unprompted.</li>
           <li>Leads efforts spanning product, design, data, and engineering when best placed to, regardless of title.</li>
-          <li>Knows the customers and business context behind the team's work well enough to make tradeoffs.</li>
+          <li>Can explain the customer and business context behind the team's work, and uses it to make tradeoffs.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted advisor to product and business leaders; shapes ambiguous initiatives from the start.</li>
-          <li>Understands the business model, customers, and key metrics; speaks to them fluently.</li>
+          <li>Product and business leaders bring them in at the start of ambiguous initiatives.</li>
+          <li>Can explain the business model, customer segments, and key metrics, and how their work moves them.</li>
           <li>Represents all of engineering to leadership.</li>
         </ul>
       </td>
@@ -514,7 +514,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Clear and concise, pitched to the audience.</li>
+          <li>Writes and speaks clearly for the audience: detail for engineers, outcomes for partners.</li>
         </ul>
       </td>
       <td>
@@ -564,16 +564,16 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Self-directed; steady progress without constant input.</li>
+          <li>Plans and sequences own work; steady progress without daily direction.</li>
           <li>Knows when to ask for help and how to get unblocked.</li>
-          <li>Understands the business rationale for the team's work and where the business is heading.</li>
+          <li>Can explain why the team's work matters to the business.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Weighs business impact against technical strategy in planning.</li>
           <li>Owns complex tasks end-to-end.</li>
-          <li>Fluent in team priorities and business OKRs.</li>
+          <li>Can explain the team's priorities and OKRs, and how their work ladders up.</li>
         </ul>
       </td>
       <td>
@@ -585,8 +585,8 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       <td>
         <ul>
           <li>Sets medium-term technical direction for multiple teams, grounded in the business; influences business direction.</li>
-          <li>Self-directs toward the highest-leverage problems across teams.</li>
-          <li>Spreads understanding of business priorities and how the work fits the bigger picture.</li>
+          <li>Picks the highest-leverage problems across teams without being pointed at them.</li>
+          <li>Explains business priorities so engineers can connect their work to the bigger picture.</li>
         </ul>
       </td>
       <td>
@@ -610,7 +610,7 @@ Each level encompasses the previous ones, and there is flexibility in how to ope
       </td>
       <td>
         <ul>
-          <li>Bias for action: act, learn, adjust.</li>
+          <li>Acts on incomplete information, then learns and adjusts.</li>
           <li>Jumps on outages.</li>
           <li>Persistent through roadblocks; pulls in others as needed.</li>
           <li>Solves problems outside their focus area; interprets the role broadly.</li>
