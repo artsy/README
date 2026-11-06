@@ -670,15 +670,15 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
 
 ## Engineering Management
 
-A manager’s role at Artsy balances people management responsibilities with team delivery responsibilities. As a people manager, they are responsible for hiring, retaining, growing and managing the performance of their reports. Additionally, they're expected to significantly impact teams' success through their own technical contribution and/or delivery management. Delivery management is broadly defined here as any non-coding activity that will help the team ship faster, with better quality, and with increased impact (for instance: improving team processes, mitigating risks around release planning, facilitating internal and external communication). As an engineering manager grows at Artsy, their scope of impact will increase from one team to multiple teams and from managing ICs to managing ICs and other EMs.
+A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and/or delivery management: any non-coding work that helps the team ship faster, with better quality, and with more impact. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
 
-### tl;dr
+### Levels at a glance
 
-- Engineering Manager 1: Transitional from an Individual Contributor role, the main focus is learn how to manage people.
-- Engineering Manager 2: Proficient at managing 6+ Individual Contributors and act as a delivery multiplier on their team.
-- Senior Engineering Manager: Has meaningful delivery impact across multiple teams and starts having engineering org wide impact, can start learning how to manage managers.
-- Director of Engineering: Proficient at managing Engineering Managers and has consistent engineering org wide impact.
-- Senior Director of Engineering: Has consistent company wide impact.
+- Engineering Manager 1 (M2): Transitioning from an individual contributor role; focused on learning to manage people.
+- Engineering Manager 2 (M3): Manages a full team and acts as a delivery multiplier for it.
+- Senior Engineering Manager (M4): Delivery impact across multiple teams and the beginnings of engineering-wide impact; may start managing managers.
+- Director of Engineering (M5): Manages engineering managers; consistent engineering-wide impact.
+- Senior Director of Engineering (M6): Consistent company-wide impact.
 
 ### Evaluation criteria
 
@@ -690,188 +690,337 @@ A manager’s role at Artsy balances people management responsibilities with tea
   - Level and type of impact made via decisions and people direction
 - Influence
   - Nature and level of influence on projects, strategy, and internal and external contacts
-  - Size and complexity of managing organizations
+  - Size and complexity of the organization managed
 - Discretion
   - Nature of guidance received
   - Nature of guidance provided to others
 
-### Engineering Management Ladder
+### People & Business Leadership
 
 <table class="data-table">
   <tbody>
     <tr>
-      <td class="border-top">Artsy Level</td>
-      <td class="border-top">Title</td>
-      <td class="border-top">People & Business Leadership</td>
-      <td class="border-top">Impact</td>
-      <td class="border-top">Influence</td>
-      <td class="border-top">Discretion</td>
-    </tr>
-    <tr>
-      <td class="border-top">M2</td>
+      <td class="border-top">People &amp; business leadership</td>
       <td class="border-top">Engineering Manager 1</td>
-      <td class="border-top">
-        <ul>
-          <li>Can own a hiring pipeline (including: JD, sourcing, interview process, closing, onboarding) for a junior role with support from their manager.</li>
-          <li>Can manage effectively Engineering 1, 2 and Senior Eng 1 ICs, ensure engineers have the skills needed to support their team and help them grow to the next level.</li>
-          <li>Can address performance issues with support from their manager.</li>
-          <li>Knows how to run 1:1s effectively; facilitates constructive development conversations and reviews; and participates in Engineering Calibration.</li>
-          <li>Ensures engineers understand how the work they are doing ladders up to OKRs & wider company goals.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Ensures that their reports consistently deliver high quality work.</li>
-          <li>Active contributor in a given product / platform team.</li>
-          <li>Proactively monitors team health and delivery.</li>
-          <li>Identifies team dysfunctions and, where necessary, makes them visible in contexts such as team retrospectives or manager forums.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Builds strong ties to the rest of the engineering manager community and activity participates in manager-wide forums.</li>
-          <li>Knows how to get high quality feedback from PMs and other members of their reports' teams.</li>
-          <li>Identifies team staffing needs.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Will usually have 2-4 direct reports.</li>
-          <li>Provides timely, actionable feedback.</li>
-          <li>Enlists support from their manager to establish the right growth path for their reports.</li>
-          <li>This is usually a transitional step into management for an established Senior Engineer. This level is internal only (i.e. we won't hire into this level) and we expect EM1 to grow to EM2 within ~18m or so.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td class="border-top">M3</td>
-      <td class="border-top">Engineer Manager 2</td>
-      <td class="border-top">
-        <ul>
-          <li>Can own a hiring pipeline and drive improvements to successfully fill open roles with high quality candidates without compromising on diversity within a reasonable timeline.</li>
-          <li>Effectively coaches senior engineers in a way that lines up with team goals.</li>
-          <li>Knows how to help engineers identify their superpowers and increase their impact by leaning into their strengths.</li>
-          <li>Addresses performance issues in a timely manner and with empathy.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Works closely with the team to meet the sprint goals; significantly accelerates the delivery and increases the impact of the team throughout the quarter.</li>
-          <li>Effectively addresses team health issues both in their own and their reports' teams when need be.</li>
-          <li>Leads some engineering wide improvements.</li>
-          <li>Partners effectively with the core team to get their team to a higher performing state.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Develops strong collaboration with PMs and can give feedback on the teams' strategy.</li>
-          <li>Facilitates cross pollination to improve quality and delivery processes.</li>
-          <li>Leverages insights from XFN partners to make globally optimal staffing decisions, aligning business needs with their reports' growth opportunities.</li>
-          <li>Can effectively collaborate with XFN partners to drive team wide improvements.</li>
-          <li>Knows how best to leverage strong technical guidance and / or effective delivery management to accelerate team's impact.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Will usually have 6+ Eng IC Reports.</li>
-          <li>Establishes the right growth path for their reports with minimal guidance from their manager.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td class="border-top">M4</td>
+      <td class="border-top">Engineering Manager 2</td>
       <td class="border-top">Senior Engineering Manager</td>
-      <td class="border-top">
-        <ul>
-          <li>Optimizes Eng IC hiring at scale and across pipelines.</li>
-          <li>Starts managing Engineering Managers.</li>
-          <li>Can own a EM hiring pipeline with support from their manager.</li>
-          <li>Can grow senior and staff engineers to have a multiplier effect on their team.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Can navigate and lead teams through ambiguous situations, tackle complex issues, and align strategy with company priorities.</li>
-          <li>Significantly accelerates the delivery and increases the impact of multiple teams.</li>
-          <li>Guides teams to provide maximum, user-focused impact. Pushes team to demonstrate greater sense of urgency. Constantly experiments with ways to become more efficient.</li>
-          <li>Regularly drives engineering wide improvements.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Develops strong collaboration with PDDE Leadership team members.</li>
-          <li>Can successfully influence XFN partners and senior engineers to drive improvements across teams.</li>
-          <li>Suggest optimal resource allocation given business goals and constraints.</li>
-          <li>Knows how to combine technical guidance, delivery management and coaching to increase teams' impact.</li>
-          <li>Proactively identifies issues across multiple teams and effectively addresses them.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Get supports from their manager to establish the right growth path for their EM reports, autonomously drives career of all their ICs reports.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td class="border-top">M5</td>
       <td class="border-top">Director of Engineering</td>
-      <td class="border-top">
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Hiring</td>
+      <td>
         <ul>
-          <li>Manage and coach Engineering Managers to be effective communicators and managers of their people.</li>
-          <li>Can drive and improve EM hiring pipeline.</li>
-          <li>Ensures that EMs are mentoring and managing teams effectively towards results.</li>
+          <li>Owns a hiring pipeline for a junior role (job description, sourcing, interviews, closing, onboarding) with manager support.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Proactively identifies and drives engineering wide improvements.</li>
-          <li>Proactively identifies issues across teams and disciplines and effectively addresses them.</li>
-          <li>Drives execution of large & complex PDDE initiatives.</li>
-          <li>Is accountable for long term technical roadmap to support the business needs and unlock growth.</li>
+          <li>Owns and improves a hiring pipeline; fills roles with strong, diverse candidates in reasonable time.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Drives PDDE changes in close partnership with PDDE Leadership team.</li>
-          <li>Actively participates in cross-org leadership activities.</li>
-          <li>Leverages network across the company to develop strong empathy for the various business needs.</li>
-          <li>Can give effective feedback on and influence company strategy.</li>
-          <li>Regularly delegates and increases own impact by helping others to achieve more.</li>
+          <li>Optimizes engineer hiring across pipelines.</li>
+          <li>Owns an engineering manager hiring pipeline with manager support.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Works in partnership (provides input and data) with leadership to set goals and objectives for area of responsibility.</li>
-          <li>Plans the growth of their organization and scales the team.</li>
+          <li>Drives and improves engineering manager hiring.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives Director hiring.</li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td class="border-top">M6</td>
-      <td class="border-top">Senior Director of Engineering</td>
-      <td class="border-top">
+      <td>Coaching and growth</td>
+      <td>
         <ul>
-          <li>Can manage Directors as well as EMs.</li>
-          <li>Can drive Director hiring pipeline.</li>
-          <li>Grows engineering leaders.</li>
-          <li>Provides the right balance of direction and empowerment so EMs and teams make decisions that are aligned with the company and engineering strategy and goals.</li>
+          <li>Manages Engineer 1 through Senior Engineer 1; ensures reports have the skills their team needs and grow toward the next level.</li>
+          <li>Runs effective 1:1s and development conversations; participates in calibration.</li>
+          <li>Connects reports' work to OKRs and company goals.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Guide teams and their leaders in setting aggressive OKRs and goals that maximize impact while continually improving their ability to execute more quickly, effectively, and healthily towards delivering results.</li>
+          <li>Coaches senior engineers in line with team goals.</li>
+          <li>Helps engineers find their strengths and lean into them.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Starts managing engineering managers.</li>
+          <li>Grows senior and staff engineers into multipliers for their teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Coaches engineering managers to be effective communicators and managers of people.</li>
+          <li>Ensures engineering managers manage their teams toward results.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Manages Directors and engineering managers; grows engineering leaders.</li>
+          <li>Balances direction and empowerment so teams make decisions aligned with company and engineering strategy.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Performance</td>
+      <td>
+        <ul>
+          <li>Provides timely, actionable feedback.</li>
+          <li>Addresses performance issues with manager support.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Addresses performance issues promptly and with empathy.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+### Impact
+
+<table class="data-table">
+  <tbody>
+    <tr>
+      <td class="border-top">Impact</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Delivery</td>
+      <td>
+        <ul>
+          <li>Reports consistently deliver high-quality work.</li>
+          <li>Active contributor on their team.</li>
+          <li>Monitors team health and delivery.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Works with the team to meet its goals; measurably accelerates delivery and impact over the quarter.</li>
+          <li>Uses technical guidance and delivery management to accelerate the team.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Leads teams through ambiguity and complex issues; aligns strategy with company priorities.</li>
+          <li>Measurably accelerates delivery and impact across multiple teams.</li>
+          <li>Pushes for user-focused impact and urgency; experiments with ways to be more efficient.</li>
+          <li>Combines technical guidance, delivery management, and coaching to increase teams' impact.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives execution of large, complex Product &amp; Technology initiatives.</li>
+          <li>Accountable for a long-term technical roadmap that supports business needs and unlocks growth.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Guides leaders to set ambitious goals and keep improving how quickly, effectively, and healthily they execute.</li>
           <li>Drives execution of company-wide initiatives.</li>
         </ul>
       </td>
-      <td class="border-top">
+    </tr>
+    <tr>
+      <td>Team health</td>
+      <td>
         <ul>
-          <li>Builds effective collaboration with other organizations outside of PDDE.</li>
+          <li>Surfaces team dysfunctions in retrospectives or manager forums.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Influences future strategy and results through input to leadership teams and management of key business operations.</li>
-          <li>Develops innovative ideas, solutions and market opportunities by integrating expertise in area and understanding of the business and market.</li>
+          <li>Resolves team health issues in their own and their reports' teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies and addresses issues across multiple teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies and addresses issues across teams and disciplines.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Engineering-wide improvement</td>
+      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Leads some engineering-wide improvements.</li>
+          <li>Spreads quality and delivery practices between teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Regularly drives engineering-wide improvements.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Proactively identifies and drives engineering-wide improvements.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+### Influence
+
+<table class="data-table">
+  <tbody>
+    <tr>
+      <td class="border-top">Influence</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Cross-functional partnership</td>
+      <td>
+        <ul>
+          <li>Gets high-quality feedback on reports from partners and teammates.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Strong partnership with product; gives feedback on team strategy.</li>
+          <li>Drives team-wide improvements with partners.</li>
+          <li>Uses partner input to make staffing decisions that balance business needs and reports' growth.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Strong collaboration with Product &amp; Technology leadership.</li>
+          <li>Influences partners and senior engineers to drive improvements across teams.</li>
+          <li>Proposes resource allocation given business goals and constraints.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives Product &amp; Technology changes with its leadership team.</li>
+          <li>Builds a network across the company to understand its business needs.</li>
+          <li>Gives feedback on and influences company strategy.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Builds collaboration with organizations outside Product &amp; Technology.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Leadership community</td>
+      <td>
+        <ul>
+          <li>Active in the engineering manager community and its forums.</li>
+          <li>Identifies team staffing needs.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Active in cross-org leadership.</li>
+          <li>Delegates to increase impact through others.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+### Discretion
+
+<table class="data-table">
+  <tbody>
+    <tr>
+      <td class="border-top">Discretion</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Autonomy</td>
+      <td>
+        <ul>
+          <li>Sets reports' growth paths with manager support.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets reports' growth paths with minimal guidance.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives engineer reports' careers autonomously; engineering manager reports' with manager support.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets goals for their area in partnership with leadership.</li>
+          <li>Plans and scales their organization.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Influences company strategy and results through leadership input and ownership of key business operations.</li>
+          <li>Develops new ideas, solutions, and market opportunities from expertise and business understanding.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Scope</td>
+      <td>
+        <ul>
+          <li>A few direct reports.</li>
+          <li>A transitional step for an established senior engineer; internal only, with growth to Engineering Manager 2 expected within about 18 months.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>A full team of engineers.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Multiple teams; may include engineering managers.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Engineering managers and their teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Directors, engineering managers, and their organizations.</li>
         </ul>
       </td>
     </tr>
