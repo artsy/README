@@ -670,15 +670,15 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
 
 ## Engineering Management
 
-A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and/or delivery management: any non-coding work that helps the team ship faster, with better quality, and with more impact. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
+A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and/or delivery management: any non-coding work that helps the team ship faster, with better quality, and with more impact. Managers shape opportunities into discrete initiatives or experiments, bringing their mix of product context and technical insight, build alongside their teams, and hold engineers to end-to-end ownership of outcomes. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
 
 ### Levels at a glance
 
 - Engineering Manager 1 (M2): Transitioning from an individual contributor role; focused on learning to manage people.
-- Engineering Manager 2 (M3): Manages a full team and acts as a delivery multiplier for it.
-- Senior Engineering Manager (M4): Delivery impact across multiple teams and the beginnings of engineering-wide impact; may start managing managers.
-- Director of Engineering (M5): Manages engineering managers; consistent engineering-wide impact.
-- Senior Director of Engineering (M6): Consistent company-wide impact.
+- Engineering Manager 2 (M3): Manages a full team; shapes opportunities into initiatives and multiplies the team's delivery.
+- Senior Engineering Manager (M4): Raises impact per person across multiple teams; drives engineering-wide improvements; may start managing managers.
+- Director of Engineering (M5): Manages engineering managers; accountable for the technical roadmap and the cost and output of their organization.
+- Senior Director of Engineering (M6): Sets engineering's operating model; consistent company-wide impact.
 
 ### Evaluation criteria
 
@@ -743,12 +743,15 @@ A manager's role at Artsy balances people management with team delivery. As a pe
           <li>Manages Engineer 1 through Senior Engineer 1; ensures reports have the skills their team needs and grow toward the next level.</li>
           <li>Runs effective 1:1s and development conversations; participates in calibration.</li>
           <li>Connects reports' work to OKRs and company goals.</li>
+          <li>Sets each report concrete growth goals, such as shipping in an unfamiliar system or adopting and sharing a new workflow.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Coaches senior engineers in line with team goals.</li>
           <li>Helps engineers find their strengths and lean into them.</li>
+          <li>Creates regular chances for the team to hear from customers and learn the business.</li>
+          <li>Expects curiosity and experimentation; recognizes autonomy, learning, and collaboration in feedback and calibration.</li>
         </ul>
       </td>
       <td>
@@ -776,11 +779,14 @@ A manager's role at Artsy balances people management with team delivery. As a pe
         <ul>
           <li>Provides timely, actionable feedback.</li>
           <li>Addresses performance issues with manager support.</li>
+          <li>Holds engineers to owning quality and results end-to-end.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Addresses performance issues promptly and with empathy.</li>
+          <li>In calibration, weighs initiative alongside what reached production and how well it runs.</li>
+          <li>Names gaps in pace, breadth, or ownership directly and kindly.</li>
         </ul>
       </td>
       <td>&nbsp;</td>
@@ -807,34 +813,38 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       <td>
         <ul>
           <li>Reports consistently deliver high-quality work.</li>
-          <li>Active contributor on their team.</li>
+          <li>Builds alongside the team, especially tools that remove toil or improve velocity.</li>
           <li>Monitors team health and delivery.</li>
         </ul>
       </td>
       <td>
         <ul>
+          <li>Shapes opportunities into discrete initiatives or experiments, bringing product context and technical insight.</li>
           <li>Works with the team to meet its goals; measurably accelerates delivery and impact over the quarter.</li>
-          <li>Uses technical guidance and delivery management to accelerate the team.</li>
+          <li>Removes busywork so engineers spend their time shipping, with autonomy over how.</li>
+          <li>Runs the team in the open and asynchronously by default; adds meetings only when they earn their place.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Leads teams through ambiguity and complex issues; aligns strategy with company priorities.</li>
           <li>Measurably accelerates delivery and impact across multiple teams.</li>
+          <li>Expects more impact per person and wider scope from each team; invests in tooling that removes toil across teams.</li>
           <li>Pushes for user-focused impact and urgency; experiments with ways to be more efficient.</li>
-          <li>Combines technical guidance, delivery management, and coaching to increase teams' impact.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Drives execution of large, complex Product &amp; Technology initiatives.</li>
           <li>Accountable for a long-term technical roadmap that supports business needs and unlocks growth.</li>
+          <li>Cost-justifies the organization's investments; grows leverage per person rather than headcount.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Guides leaders to set ambitious goals and keep improving how quickly, effectively, and healthily they execute.</li>
           <li>Drives execution of company-wide initiatives.</li>
+          <li>Sets engineering's operating model; accountable for its cost and output against company goals.</li>
         </ul>
       </td>
     </tr>
@@ -916,7 +926,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
         <ul>
           <li>Strong collaboration with Product &amp; Technology leadership.</li>
           <li>Influences partners and senior engineers to drive improvements across teams.</li>
-          <li>Proposes resource allocation given business goals and constraints.</li>
+          <li>Understands the business model and economics well enough to propose where people and spend go.</li>
         </ul>
       </td>
       <td>
@@ -924,6 +934,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
           <li>Drives Product &amp; Technology changes with its leadership team.</li>
           <li>Builds a network across the company to understand its business needs.</li>
           <li>Gives feedback on and influences company strategy.</li>
+          <li>Writes the strategy and operating documents their organization runs on.</li>
         </ul>
       </td>
       <td>
@@ -984,7 +995,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Sets goals for their area in partnership with leadership.</li>
+          <li>Sets goals, staffing, and budget for their area with leadership, then executes without supervision.</li>
           <li>Plans and scales their organization.</li>
         </ul>
       </td>
