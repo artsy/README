@@ -60,16 +60,13 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
   - Degree of autonomy and nature of guidance received
   - Nature of guidance provided to others
 
-### Visualisation
-
-Each level encompasses the previous ones, and there is flexibility in how to operate at each: someone might take more ownership in a smaller scope, or less ownership in a larger scope. The visual below, inspired by [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/), shows this. It predates the Senior Staff level.
-
-<img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
-
 ### Resources
 
 - [Company-wide framework 🔑](https://docs.google.com/spreadsheets/d/1rw7wEUvigrD_0Vb50Bzz35BQxo58tFwHhDJAS7v5pLU/edit?gid=1253823157#gid=1253823157) for levels and titles.
 - Keep a [brag document](https://jvns.ca/blog/brag-documents/): neither you nor your manager will remember everything you did. This [template 🔑](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) includes real examples from Artsy engineers.
+- Levels as ownership versus scope, after [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/): each level encompasses the previous ones, and one can stretch in either direction. Predates Senior Staff.
+
+  <img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
 
 ### Knowledge
 
