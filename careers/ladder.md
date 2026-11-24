@@ -29,18 +29,18 @@ Individual contributors build and operate what we ship and have no direct report
 
 At every level we expect:
 
-- **Outcomes over output.** Production is what counts. We celebrate what reaches end users, or what enables that. Engineers are proactive and own what they ship end-to-end: quality, operations, side effects, and follow-ups.
-- **Learning and growth.** Technology changes fast, so we expect a similar pace of learning. We value curiosity and breadth over a fixed profile or toolset.
+- **Outcomes over output.** Production is what counts. We celebrate what reaches end users, or what enables that. Engineers are proactive and own what they ship end-to-end: quality, operations (performance, security, instrumentation…), and follow-ups.
+- **Learning and growth.** Technology changes fast, so we expect active learning. We value curiosity and breadth over a fixed profile or toolset.
 - **Systems thinking.** Our environment is complex and our team is lean, so we value simplicity and repeatable, robust workflows that let us move quickly and experiment safely.
 
 ### Levels at a glance
 
-- Engineer 1 (IC2): Delivers effectively on their own work.
+- Engineer 1 (IC2): Delivers effectively on their work, guided by their team.
 - Engineer 2 (IC3): An effective, self-directed team member.
 - Senior Engineer 1 (IC4): Drives change and impact across a significant portion of their team.
 - Senior Engineer 2 (IC5): Drives change and impact across their whole team and into adjacent teams.
 - Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
-- Senior Staff Engineer (IC7): Drives change and impact across the full Product & Technology organization.
+- Senior Staff Engineer (IC7): Drives change and impact across the full Product organization.
 
 _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder)._
 
@@ -63,7 +63,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
 
 - [Company-wide framework 🔑](https://docs.google.com/spreadsheets/d/1rw7wEUvigrD_0Vb50Bzz35BQxo58tFwHhDJAS7v5pLU/edit?gid=1253823157#gid=1253823157) for levels and titles.
 - Keep a [brag document](https://jvns.ca/blog/brag-documents/): neither you nor your manager will remember everything you did. This [template 🔑](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) includes real examples from Artsy engineers.
-- Levels as ownership versus scope, after [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/): each level encompasses the previous ones, and one can stretch in either direction. Predates Senior Staff.
+- Visualization of levels as ownership versus scope (below), after [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/): each level encompasses the previous ones, and one can stretch in either direction.
 
   <img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
 
@@ -87,6 +87,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
           <li>Applies CS fundamentals (data structures, databases, client/server, networking) in everyday work.</li>
           <li>Learns Artsy conventions (design system, Tech Radar).</li>
           <li>Ships code all the way to production.</li>
+          <li>Understands the code they contribute.</li>
           <li>Uses basic debugging, error-reporting, and monitoring tools.</li>
         </ul>
       </td>
@@ -108,14 +109,14 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>
         <ul>
           <li>Knows production infrastructure end-to-end; regularly improves testing, deployment, monitoring, and alerting.</li>
-          <li>Has shipped and operated changes in more than one stack or layer.</li>
+          <li>Effectively ships and operates end-to-end solutions.</li>
           <li>Spots cross-team dependencies, failure modes, and side effects early, and plans around them.</li>
           <li>Finds and fixes security, performance, scalability, and reliability problems before they surface; gets that work on the roadmap.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Go-to expert in several domains; has shipped and operated changes across the stack and on multiple platforms.</li>
+          <li>Go-to expert in several domains; has shipped and operated changes across stacks and platforms.</li>
           <li>Builds, operates, and evolves the complex, large-scale systems others build on.</li>
           <li>Puts in place the guardrails (isolation, rollback, observability) that let teams experiment safely.</li>
         </ul>
@@ -123,7 +124,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>
         <ul>
           <li>The reference on platform architecture across all stacks and products; others check major decisions with them.</li>
-          <li>Takes on and resolves the organization's hardest technical problems.</li>
+          <li>Brings insight to identify and resolve the organization's hardest technical problems.</li>
         </ul>
       </td>
     </tr>
@@ -132,6 +133,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>
         <ul>
           <li>Builds APIs, tests, and components from examples or with guidance.</li>
+          <li>Effectively utilizes mentors, documentation, and modern tooling.</li>
           <li>Flags the shortcuts they take and follows up to pay them back.</li>
         </ul>
       </td>
@@ -208,7 +210,8 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>Learning and growth</td>
       <td>
         <ul>
-          <li>Ramps up quickly on new areas of the codebase and product; asks good questions.</li>
+          <li>Ramps up quickly on new areas of the codebase and product.</li>
+          <li>Approaches problems with curiosity, asking questions to get a deeper understanding.</li>
         </ul>
       </td>
       <td>
@@ -287,7 +290,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       </td>
       <td>
         <ul>
-          <li>Drives change across the full Product & Technology organization.</li>
+          <li>Drives change across the full Product organization.</li>
         </ul>
       </td>
     </tr>
@@ -334,7 +337,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>Outcomes</td>
       <td>
         <ul>
-          <li>Sees own changes through to production and confirms they work.</li>
+          <li>Sees own changes through to production, verifying and monitoring the results.</li>
         </ul>
       </td>
       <td>
@@ -352,7 +355,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       </td>
       <td>
         <ul>
-          <li>Leads multi-month initiatives spanning several systems or teams, such as a new technology or a migration, from idea to measured result in production.</li>
+          <li>Leads high-complexity or long-term initiatives, such as a new technology or a migration, from idea to measured result in production.</li>
           <li>Ties initiatives to business metrics and reports on results.</li>
         </ul>
       </td>
@@ -454,7 +457,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       </td>
       <td>
         <ul>
-          <li>Recognized technical leader across Product & Technology; the tie-breaker on contested technical questions.</li>
+          <li>Recognized technical leader across Product; the tie-breaker on contested technical questions.</li>
           <li>Grows the next staff engineers; shapes the hiring bar and leveling.</li>
         </ul>
       </td>
@@ -494,7 +497,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       </td>
       <td>
         <ul>
-          <li>Peer to leaders across Product & Technology in shaping strategy.</li>
+          <li>Peer to leaders across Product in shaping strategy.</li>
           <li>Translates business strategy into technical strategy, and back.</li>
         </ul>
       </td>
@@ -596,12 +599,14 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       <td>
         <ul>
           <li>Flags blockers early; picks up the next thing without waiting to be asked.</li>
+          <li>Can explain the problem their work solves and for whom, or seek that understanding out.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Fixes what they notice (bugs, flaky tests, rough edges) without being asked.</li>
           <li>Ships small changes quickly; observes and adjusts.</li>
+          <li>Understands the need before building and flags potential issues in advance.</li>
         </ul>
       </td>
       <td>
@@ -610,6 +615,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
           <li>Jumps on outages.</li>
           <li>Persistent through roadblocks; pulls in others as needed.</li>
           <li>Solves problems outside their focus area; interprets the role broadly.</li>
+          <li>Starts from the problem; brings evidence that it is (or isn't) worth solving.</li>
         </ul>
       </td>
       <td>
@@ -620,13 +626,15 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
       </td>
       <td>
         <ul>
-          <li>Drives org-level change: spots a critical need, rallies people, sees it through to completion.</li>
+          <li>Drives org-level change: spots high-leverage needs across teams, rallies people, sees them through to completion.</li>
           <li>Leads multi-team technical projects; delegates and holds people accountable for results.</li>
+          <li>Reframes problems and reevaluates direction when circumstances change.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Initiates and lands org-wide shifts, such as platform consolidation or new capabilities, with lasting results.</li>
+          <li>Identifies the organization's most critical problems; retires bets that stopped paying off.</li>
         </ul>
       </td>
     </tr>
@@ -833,7 +841,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Drives execution of large, complex Product &amp; Technology initiatives.</li>
+          <li>Drives execution of large, complex initiatives.</li>
           <li>Accountable for a long-term technical roadmap that supports business needs and unlocks growth.</li>
           <li>Cost-justifies the organization's investments; grows leverage per person rather than headcount.</li>
         </ul>
@@ -924,14 +932,14 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Works directly with Product &amp; Technology leadership; brought in on decisions affecting their teams.</li>
+          <li>Works directly with Product leadership; brought in on decisions affecting their teams.</li>
           <li>Has driven improvements across teams by influencing partners and senior engineers, not by authority.</li>
           <li>Understands the business model and economics well enough to propose where people and spend go.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Drives Product &amp; Technology changes with its leadership team.</li>
+          <li>Drives Product changes with its leadership team.</li>
           <li>Has working relationships across the company and can explain each area's business needs.</li>
           <li>Gives feedback on and influences company strategy.</li>
           <li>Writes the strategy and operating documents their organization runs on.</li>
@@ -941,7 +949,7 @@ A manager's role at Artsy balances people management with team delivery. As a pe
       </td>
       <td>
         <ul>
-          <li>Has standing partnerships with organizations outside Product &amp; Technology.</li>
+          <li>Has standing partnerships with organizations outside Product.</li>
         </ul>
       </td>
     </tr>
