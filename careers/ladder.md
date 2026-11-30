@@ -48,7 +48,7 @@ _Note: This ladder was originally based on [Rent the Runway's Engineering Ladder
 
 - Knowledge
   - Depth in their areas and breadth across the stack, product, and business
-  - Technical and soft skills
+  - Ongoing learning and growth
 - Impact
   - Nature and impact of problems solved and decisions made
   - Value delivered to the business and team
