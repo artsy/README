@@ -47,8 +47,7 @@ _Company Updates & Important Communication_
 
 _Practice Updates_
 
-- Mobile:
-- Web:
+- Mobile & Web:
 - Platform:
 
 _On-call Support Updates_
