@@ -11,11 +11,10 @@ This document is open and evolving. We encourage you to submit issues or start a
 
 ## Tracks
 
-The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC8) and manager track (M2–M6). The manager track is available to engineers who have achieved an "IC5 Senior Engineer" level on the individual contributor ladder.
+The Engineering Ladder encapsulates two tracks—an individual contributor (IC2–IC8) and manager track (M2–M6). The manager track is available to engineers who have reached Senior Engineer on the individual contributor ladder.
 
 | Individual Contributor | Artsy IC Level | Artsy M Level | Manager                        |
 | ---------------------- | -------------- | ------------- | ------------------------------ |
-| Intern                 | Intern         |               |                                |
 | Engineer 1             | IC2            |               |                                |
 | Engineer 2             | IC3            |               |                                |
 | Senior Engineer 1      | IC4            | M2            | Engineering Manager 1          |
@@ -26,34 +25,30 @@ The Engineering Ladder encapsulates two tracks—an individual contributor (IC2�
 
 ## Individual Contributors
 
-Individual contributor engineers define a "maker" role at Artsy where a person is responsible for writing code on a regular basis and has no direct reports. As an individual contributor engineer grows at Artsy the scale and impact of the code they write and systems they maintain is expected to increase.
+Individual contributors build and operate what we ship and have no direct reports. As they grow, the scale of the outcomes they own and the systems they shape increases: the scope of direct impact widens, and so does the sphere of influence. Increased mastery is necessary but not sufficient to expand impact.
 
-From one level to another, the scope of direct impact gradually increases and so does the sphere of influence. Increased mastery is a necessary condition but isn't sufficient to expand impact.
+At every level we expect:
 
-```
-Scope of impact:     Self     >        Team          >  Teams  > Org
-Level          : Eng 1, Eng 2 > Sen Eng 1, Sen Eng 2 >  Staff  > Sen Staff+
-```
+- **Outcomes over output.** Production is what counts. We celebrate what reaches end users, or what enables that. Engineers are proactive and own what they ship end-to-end: quality, operations (performance, security, instrumentation…), and follow-ups.
+- **Learning and growth.** Technology changes fast, so we expect active learning. We value curiosity and breadth over a fixed profile or toolset.
+- **Systems thinking.** Our environment is complex and our team is lean, so we value simplicity and repeatable, robust workflows that let us move quickly and experiment safely.
 
-### tl;dr
+### Levels at a glance
 
-- Intern: focuses on learning core skills and applying them to deliver business value
-  - TODO: This level still needs to be added to the ladder.
-- Engineer 1 (IC2): Focuses on being an effective individual contributor.
-- Engineer 2 (IC3): Is an effective team member.
-- Senior Engineer 1 (IC4): Consistently drives change and impact across a significant portion of their product team.
-- Senior Engineer 2 (IC5): Consistently drives change and impact across their whole product team.
-- Staff Engineer (IC6): can drive change and impact across multiple teams.
-- Senior Staff Engineer (IC7): can drive change and impact across full Product, Data, Design and Engineering organization
-  - TODO: This level still needs to be added to the ladder.
+- Engineer 1 (IC2): Delivers effectively on their work, guided by their team.
+- Engineer 2 (IC3): An effective, self-directed team member.
+- Senior Engineer 1 (IC4): Drives change and impact across a significant portion of their team.
+- Senior Engineer 2 (IC5): Drives change and impact across their whole team and into adjacent teams.
+- Staff Engineer (IC6): Drives change and impact across multiple teams and the shared platform.
+- Senior Staff Engineer (IC7): Drives change and impact across the full Product organization.
 
-_Note: This ladder is heavily inspired by [Better's Technical Career Ladder](https://better.engineering/technical-career-ladder/) and [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder), which we believe have the appropriate levels of specificity to enable meaningful career development conversations._
+_Note: This ladder was originally based on [Rent the Runway's Engineering Ladder](https://dresscode.renttherunway.com/blog/ladder)._
 
 ### Evaluation criteria
 
-- Knowledge Leadership
-  - Level of knowledge in a specific business area
-  - Breadth and depth of technical and soft skills
+- Knowledge
+  - Depth in their areas and breadth across the stack, product, and business
+  - Ongoing learning and growth
 - Impact
   - Nature and impact of problems solved and decisions made
   - Value delivered to the business and team
@@ -61,69 +56,75 @@ _Note: This ladder is heavily inspired by [Better's Technical Career Ladder](htt
   - Nature and level of influence on projects, strategy, and internal and external contacts
   - Effect on people around you and team dynamics
 - Discretion
-  - Nature of guidance received
+  - Degree of autonomy and nature of guidance received
   - Nature of guidance provided to others
 
-### Bragging Document
+### Resources
 
-It can be helpful to maintain a bragging document to really understand the ladder and also to get your work recognized. Julia Evans has put it really well in her [blog post](https://jvns.ca/blog/brag-documents/) explaining that neither you nor your manager will remember everything you did. To help you track your work and also get alignment with your manager on where you are standing in terms of performance you can use this [template](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) as a base for your bragging. It also contains some real world bragging examples of fellow Artsy engineers.
+- [Company-wide framework 🔑](https://docs.google.com/spreadsheets/d/1rw7wEUvigrD_0Vb50Bzz35BQxo58tFwHhDJAS7v5pLU/edit?gid=1253823157#gid=1253823157) for levels and titles.
+- Keep a [brag document](https://jvns.ca/blog/brag-documents/): neither you nor your manager will remember everything you did. This [template 🔑](https://docs.google.com/spreadsheets/d/1yPZeLhkFjlEMUfstDvOXxQXLqBKmr-I-xD0uUwdO2Zc/edit#gid=0) includes real examples from Artsy engineers.
+- Visualization of levels as ownership versus scope (below), after [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/): each level encompasses the previous ones, and one can stretch in either direction.
 
-### Visualisation
+  <img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
 
-To help with the visualisation of the ladder we have created this visual, inspired by [honeycomb.io](https://www.honeycomb.io/blog/engineering-levels-at-honeycomb/). It is not perfect but it allows for a quick overview of the levels in terms of impact as well as ownership. We wanted to show that each level encompasses the previous levels and there is flexibility in how to interpret and operate on each level based on individual interests. As mentioned in the linked article "...someone might operate at a higher level of ownership in a smaller scope or at a smaller level of ownership at a larger scope, or somewhere in between. Of course, there is value in growing in both dimensions, but it is more common to stretch in one direction or the other at any given point."
-
-<img src="./images/artsy-career-ladder.png" width="600" title="Artsy career ladder visualisation" alt="Artsy career ladder visualisation">
-
-### Knowledge Leadership
+### Knowledge
 
 <table class="data-table">
   <tbody>
     <tr>
-      <td class="border-top">Knowledge leadership</td>
+      <td class="border-top">Knowledge</td>
       <td class="border-top">Engineer 1</td>
       <td class="border-top">Engineer 2</td>
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Technical understanding</td>
       <td>
         <ul>
-          <li>Has broad knowledge of CS concepts (data structures, databases, server/client, DNS).</li>
-          <li>Proactively learns about Artsy best-practices (design system, our internal Technology Radar, etc.).</li>
-          <li>Routinely pushes code through the entire lifecycle from development to production.</li>
-          <li>Is familiar with basic troubleshooting and debugging tools including developer console, error-reporting and monitoring services.</li>
+          <li>Applies CS fundamentals (data structures, databases, client/server, networking) in everyday work.</li>
+          <li>Learns Artsy conventions (design system, Tech Radar).</li>
+          <li>Ships code all the way to production.</li>
+          <li>Understands the code they contribute.</li>
+          <li>Uses basic debugging, error-reporting, and monitoring tools.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Consistently applies Artsy best practices (design system, our internal Technology Radar, workflow, etc.).</li>
-          <li>Exhibits a basic understanding of security, performance, and scalability concerns and can address them by extending existing patterns or soliciting input.</li>
-          <li>Can trace production behaviors or issues across multiple layers.</li>
+          <li>Applies Artsy conventions consistently.</li>
+          <li>Handles basic security, performance, and scalability concerns via existing patterns or input.</li>
+          <li>Traces production issues across layers.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Knows their own technical area well, has basic familiarity with a range of shared systems and developer tools and is eager to continue to deepen and broaden expertise.</li>
-          <li>Can systematically trace and troubleshoot end-to-end issues using all available resources such as data, logs, and metrics.</li>
-          <li>Proactively considers issues of security, performance, and scalability across systems when designing software.</li>
+          <li>Go-to person for their area; changes shared systems with little help.</li>
+          <li>Troubleshoots end-to-end with data, logs, and metrics.</li>
+          <li>Designs for security, performance, and scalability across systems.</li>
+          <li>Anticipates failure modes and side effects of their changes in designs and reviews.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Knows the production infrastructure (front-end, back-end, or both) very well and contributes to it within area of expertise</li>
-          <li>Has a good understanding of and is a regular contributor to the entire software development lifecycle: testing, deployment, monitoring, alerting</li>
-          <li>Exhibits advanced understanding of software engineering best practices (including security threats, performance, scalability and reliability) and creates space for necessary investment</li>
-          <li>Leaves systems in a better state after each release, has a multiplier effect on the team by making it easier for others to contribute with high impact.</li>
+          <li>Knows production infrastructure end-to-end; regularly improves testing, deployment, monitoring, and alerting.</li>
+          <li>Effectively ships and operates end-to-end solutions.</li>
+          <li>Spots cross-team dependencies, failure modes, and side effects early, and plans around them.</li>
+          <li>Finds and fixes security, performance, scalability, and reliability problems before they surface; gets that work on the roadmap.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Demonstrates advanced knowledge in specific domains as well as basic expertise across the whole stack.</li>
-          <li>Outstanding technical contributions, widely recognized throughout the whole engineering team as an expert in many parts of the code base.</li>
-          <li>Actively contributes to complex systems (front-end and/or back-end, etc.) or products shared across the engineering team.</li>
-          <li>Routinely contributes to the maintenance of large scale and impactful services.</li>
+          <li>Go-to expert in several domains; has shipped and operated changes across stacks and platforms.</li>
+          <li>Builds, operates, and evolves the complex, large-scale systems others build on.</li>
+          <li>Puts in place the guardrails (isolation, rollback, observability) that let teams experiment safely.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>The reference on platform architecture across all stacks and products; others check major decisions with them.</li>
+          <li>Brings insight to identify and resolve the organization's hardest technical problems.</li>
         </ul>
       </td>
     </tr>
@@ -131,34 +132,41 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>Technical decision-making</td>
       <td>
         <ul>
-          <li>Can create or update an API, test, or component by following existing examples or with guidance.</li>
-          <li>Shows an understanding of when to take implementation shortcuts and when it needs to be paid back.</li>
+          <li>Builds APIs, tests, and components from examples or with guidance.</li>
+          <li>Effectively utilizes mentors, documentation, and modern tooling.</li>
+          <li>Flags the shortcuts they take and follows up to pay them back.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Consistently improves codebase while recognizing when to ship vs. invest.</li>
-          <li>Carefully considers the appropriate layer or system with which to satisfy a given need.</li>
-          <li>Routinely designs small-to-medium features within a single application or area that align with best-practices and anticipate basic questions and concerns about security, performance, scalability and reliability.</li>
+          <li>Makes and explains ship-versus-invest calls on their own work.</li>
+          <li>Picks the right layer or system for a need; prefers simple, proven solutions.</li>
+          <li>Designs small-to-medium features within one application.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Can identify opportunities to responsibly evaluate new technologies and / or decide to stick with existing technologies.</li>
-          <li>Within a contained service or application, shows excellent technical judgment in terms of when to build from scratch vs. using an external (i.e. library, vendor) solution.</li>
-          <li>Uses a combination of industry practice, Artsy knowledge, and situational awareness to choose technical approaches that are in line with Artsy's overall technical choices.</li>
-          <li>Demonstrates ability to design a medium-to-large feature (crossing multiple system boundaries or domains) that aligns with best-practices, proactively articulates tradeoffs against alternative design proposals, and anticipates questions/concerns.</li>
+          <li>Makes build-versus-buy calls within a service that hold up.</li>
+          <li>Chooses approaches consistent with Artsy's technical direction.</li>
+          <li>Designs medium-to-large features across system boundaries; articulates tradeoffs against alternatives.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Is trusted to think through all aspects of a problem. Seeks out and effectively weighs input from others.</li>
-          <li>Invests in getting the rest of the engineering group familiar with these decisions.</li>
+          <li>Owns design decisions for the team's larger initiatives; seeks input, decides, documents the reasoning.</li>
+          <li>Makes cross-team decisions and writes them up so other teams can act.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Consistently makes decisions about the engineering team's technical roadmap and overall architecture.</li>
+          <li>Authors the technical roadmap and major architecture decisions; names org-level risks before they become incidents.</li>
+          <li>Weighs business impact, cost, and risk; chooses the simplest approach that serves the whole platform.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets multi-year technical strategy with leadership, tied to business direction.</li>
+          <li>Decides the organization's hardest build, buy, or retire questions.</li>
         </ul>
       </td>
     </tr>
@@ -166,42 +174,74 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>Code quality</td>
       <td>
         <ul>
-          <li>Writes code that is easy to read and follow, has no obvious bugs and has corresponding unit tests.</li>
-          <li>Can identify minor file-level opportunities to refactor code and sets aside time to do it.</li>
+          <li>Readable, tested code that rarely needs fixes after merge.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Contributes code that is correct, follows accepted patterns, and is commonly mergeable with minimal guidance within their own area of expertise.</li>
-          <li>Identifies and makes time for straightforward refactoring opportunities.</li>
-          <li>Doesn't write tests because they "think they should". Instead, uses tests, QA, monitoring systems, and other tools to guide the right changes and gain confidence.</li>
+          <li>Correct, idiomatic pull requests that merge after few review rounds.</li>
+          <li>Makes time for straightforward refactors.</li>
+          <li>Chooses the tests, QA, and monitoring that fit each change, and can say what each gives them.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Matches rigor to the product's maturity: a new experiment and an established product get the bar each needs.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets and enforces the team's quality bar in review and planning; drives down shared tech debt.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Measurable stability, performance, or scalability gains across several services.</li>
+          <li>Has retired or consolidated systems, cutting platform complexity and cost.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Standards and tooling they introduced are in use across the organization.</li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <td>Industry knowledge</td>
-      <td>&nbsp;</td>
+      <td>Learning and growth</td>
       <td>
         <ul>
-          <li>Spends some time staying up to date on technology trends by attending practice meetings, lunch and learns, reading blog posts, etc.</li>
+          <li>Ramps up quickly on new areas of the codebase and product.</li>
+          <li>Approaches problems with curiosity, asking questions to get a deeper understanding.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Generally up-to-date on the current technology landscape and relevant trends within a given area of expertise.</li>
+          <li>Follows technology trends via practice meetings, lunch and learns, and reading.</li>
+          <li>Picks up new systems and tools as the work demands.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Is attentive to the technical landscape and aware of current trends. Can assess when to start using new technology vs. what's worth waiting a bit longer for.</li>
+          <li>Evaluates new technology in their area with a written assessment, or makes the case to stay put.</li>
+          <li>Has taken on work in an unfamiliar stack or system within the past year.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Exhibits strong opinions and knowledge about the current technology landscape, can argue for/against technologies and their place at Artsy.</li>
+          <li>Tracks the broader landscape; judges when to adopt, wait, or retire, and brings proven options to the team.</li>
+          <li>Adopts new tools and workflows as they emerge; teaches them through demos, docs, or pairing.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Has driven adoption or retirement of a technology across teams, with a written rationale.</li>
+          <li>Regularly works in new domains and shares what they learn across engineering.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Anticipates industry shifts and positions Artsy's platform ahead of them.</li>
+          <li>Establishes practices (training, forums, experimentation time) that raise the organization's pace of learning.</li>
         </ul>
       </td>
     </tr>
@@ -219,72 +259,116 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
-      <td>Team impact</td>
+      <td>Scope of impact</td>
       <td>
         <ul>
-          <li>Completes well-defined tasks.</li>
-          <li>Actively seeks out learning opportunities in new product areas or technologies.</li>
+          <li>Own work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Contributes small improvements to our shared tools and libraries (i.e. chores from practices, fixes outside of immediate product work).</li>
+          <li>Own team.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Advocates for ways to improve our infrastructure or product in the context of a team's deliverables.</li>
-          <li>Helps prioritize the team's project backlog and assess cost vs impact of the various initiatives.</li>
-          <li>Contributes to the team longer-term planning (OKR definition, roadmap).</li>
+          <li>Drives change across a significant portion of the team.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Translate product/design specs into technical tasks that can be efficiently worked on by the members of the team and make sure team members understand the context behind what they will be building.</li>
-          <li>Brings ideas to the PM and is trusted as someone who can run with and stake out bigger projects.</li>
-          <li>Steps up as a Project Lead for key initiatives and can coordinate workstreams across the team.</li>
-          <li>Often has conversations with the PM about improvements to the product or infrastructure, occasionally comes up with completely new ideas.</li>
+          <li>Drives change across the whole team and into adjacent teams.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Comes up with larger ideas of changes to the product roadmap and advocates for them convincingly.</li>
-          <li>Anticipates technical issues at the org level and helps everyone make architectural and design decisions to avoid them.</li>
-          <li>Bonus: Does things to promote Artsy's engineering brand: i.e. writing blog posts, speaking at external events, open-sourcing projects or working with external contributors.</li>
+          <li>Drives change across multiple teams and the shared platform.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives change across the full Product organization.</li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td>Product impact</td>
-      <td>&nbsp;</td>
+      <td>Team and platform impact</td>
       <td>
         <ul>
-          <li>Can be relied upon to deliver features on the team's critical path.</li>
+          <li>Improves the docs, tests, and setup they touch; leaves it better than they found it.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Delivers significant business value by helping the team deliver on its overall goals.</li>
-          <li>Identifies and delivers technical improvements that benefit the team.</li>
-          <li>Regularly leads larger initiatives (spanning a month or two) that require coordination with 2-3 engineers and / or a high level of technical complexity.</li>
-          <li>Breaks down ambiguous business problems and sequences the tasks to deliver value quickly and incrementally.</li>
+          <li>Improves shared tools and automates repetitive steps beyond immediate product work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Can lead a very large initiative (multiple months long) for a complex project, like introducing a new piece of technology.</li>
-          <li>Keeps an eye on the entire team's quality and sets aside time to fix "tragedy of the commons" things (e.g. missing tests or tech debt). Holds team members to a high standard for testing, performance, and code readability.</li>
-          <li>Accelerates team's impact by advocating for and by leading technical plans, spikes, proof of concepts, etc.</li>
-          <li>Keeps an eye on Artsy's general architecture and team-wide technical decisions. Advocates for and is able to drive change when necessary.</li>
+          <li>Delivers infrastructure and product improvements; turns one-off fixes into repeatable workflows others can use.</li>
+          <li>Contributes to team planning: backlog prioritization, OKRs, roadmap.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Has made an obvious positive impact on some engineering or product top line metrics.</li>
-          <li>Drives process changes in the entire engineering team.</li>
-          <li>Has track record of creating sweeping improvements in stability, performance, and scalability across services and reduces complexity to get more done with less.</li>
+          <li>Shapes problems into well-sequenced work with clear context; refines direction as the work unfolds.</li>
+          <li>Proposes product and infrastructure improvements backed by customer and business insight, and leads them when best placed to.</li>
+          <li>Speeds up the team with plans, spikes, tooling, and workflows the team keeps using.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Ideas they proposed are on the product or platform roadmap, backed by customer and business evidence.</li>
+          <li>Tooling, platform work, or methods they introduced are used by multiple teams and reduce toil.</li>
+          <li>Bonus: promotes Artsy's engineering brand (writing, speaking, open source).</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Shapes the organization's roadmap and investment priorities with leadership.</li>
+          <li>Represents Artsy engineering externally: talks, writing, open source, partnerships.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Outcomes</td>
+      <td>
+        <ul>
+          <li>Sees own changes through to production, verifying and monitoring the results.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Reliably delivers on the team's critical path; owns each change through release and follow-up.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Regularly delivers work that moves the team's goals, and can point to the results.</li>
+          <li>Leads month-scale initiatives involving 2–3 engineers or high complexity.</li>
+          <li>Starts from the problem; breaks it into incremental, value-first steps, refining with partners.</li>
+          <li>Owns outcomes end-to-end: quality, operations, side effects, and follow-ups.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Leads high-complexity or long-term initiatives, such as a new technology or a migration, from idea to measured result in production.</li>
+          <li>Ties initiatives to business metrics and reports on results.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Repeatedly moves product or business top-line metrics across multiple teams.</li>
+          <li>Leads the organization's largest migrations and platform shifts to completion.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Accountable for the outcomes of org-wide, multi-quarter initiatives.</li>
+          <li>Has delivered technology that opened a new business capability or market.</li>
         </ul>
       </td>
     </tr>
@@ -302,101 +386,119 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
       <td>Team influence</td>
       <td>
         <ul>
-          <li>Builds relationships with team members.</li>
-          <li>Actively participates in team rituals.</li>
-          <li>Provides clear, timely updates about tasks' progress or obstacles.</li>
-          <li>Aims to understand others' pull requests and makes time to participate in code review, QA, and releases.</li>
+          <li>Participates in team rituals; known and trusted by teammates.</li>
+          <li>Works in the open: clear, timely progress updates in shared channels.</li>
+          <li>Takes part in code review, QA, and releases.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Provides constructive feedback and observations during team retrospectives.</li>
+          <li>Offers constructive observations in retrospectives.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Suggests process changes in the team</li>
-          <li>Routinely takes ownership for retro action items.</li>
-          <li>Routinely facilitates existing team ceremonies.</li>
+          <li>Proposes process changes, some of which the team adopts.</li>
+          <li>Owns retro action items.</li>
+          <li>Facilitates team ceremonies.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Proactively organizes retrospectives and other team discussions.</li>
-          <li>Actively works to make the team function more effectively.</li>
-          <li>Can drive change without formal authority.</li>
+          <li>Organizes retrospectives and team discussions; has changed how the team works without formal authority.</li>
+          <li>Their work is the example others point to for the team's standards.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Has changed how multiple teams work together: shared processes, interfaces, or rituals.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Org-wide processes, standards, or forums trace back to them.</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td>Engineering influence</td>
       <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Provides help and support to other engineers within their area of expertise.</li>
-          <li>Participates in our interviewing process and is prompt and thoughtful in their feedback.</li>
-          <li>Takes time to provide constructive feedback on pull requests.</li>
-          <li>Participates in technical conversations within the team.</li>
+          <li>Helps teammates: thoughtful code review, technical discussion, support in their area.</li>
+          <li>Interviews; gives prompt, thoughtful feedback.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Mentors and/or trains other engineers in their area of expertise.</li>
-          <li>Participates in decision making at the practice level.</li>
-          <li>Can rally a small group of people beyond their team to solve a well-defined problem.</li>
-          <li>Is a sought after collaborator to help advise and unblock projects that relate to a well-defined part of our stack</li>
+          <li>Mentors others in their area.</li>
+          <li>Sought out beyond the team to advise, unblock, and rally people around a concrete problem.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Regularly administers technical interviews. Is fluent with interview best practices and actively tries to mitigate biases. Clearly identifies pros and cons of the candidate. Can represent the company and speak about the role well.</li>
-          <li>Helps organize team events</li>
-          <li>Thinks about team-wide culture and how to impact it</li>
-          <li>Occasionally sets up internal training or relevant learning opportunities</li>
+          <li>Mentors beyond their own team; sets up training and knowledge sharing.</li>
+          <li>Runs technical interviews well: mitigates bias, assesses clearly, represents Artsy.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Multiplies the effectiveness of others by facilitating cross-team work.</li>
-          <li>Recognized within engineering as having consistently good judgement and sought out by other team members for design input, code review, and technical guidance.</li>
-          <li>Takes responsibility for the team's culture and morale.</li>
-          <li>Identifies knowledge gaps and sets up whole training program/classes when necessary.</li>
-          <li>Thinks strategically about our hiring needs and advocates for cultivating or hiring necessary skillsets.</li>
-          <li>Improves the interviewing and hiring process.</li>
+          <li>Multiplies others: facilitates cross-team work, mentors senior engineers, fills knowledge gaps with training.</li>
+          <li>Sought out across engineering for design input, review, and guidance.</li>
+          <li>Notices engineering culture and morale problems and leads the fixes.</li>
+          <li>Shapes hiring and the interview process; sells Artsy to candidates.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Recognized technical leader across Product; the tie-breaker on contested technical questions.</li>
+          <li>Grows the next staff engineers; shapes the hiring bar and leveling.</li>
         </ul>
       </td>
     </tr>
     <tr>
       <td>Cross-functional collaboration</td>
-      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Effectively collaborates with other engineers and with team's cross-functional partners (including PM, Designer, Data Analyst).</li>
-          <li>Can have a conversation with the PM and provide insights to the team about project scope and implementation tradeoffs for small-to-medium features</li>
+          <li>Learns how product, design, data, and the business shape the team's work.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted by PM, Data, Design and team to reliably ships things, to make technical decisions and to be a thought partner for explorations or troubleshooting issues.</li>
+          <li>Works directly with product, design, data, and business partners; they get what they need from them.</li>
+          <li>Shapes scope and tradeoffs for small-to-medium features with partners, adjusting as they learn.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Proactively partners with PMs, Data, Design, and Business Stakeholders (on your team or other teams) to drive the best possible outcome.</li>
+          <li>Trusted by partners across functions to ship reliably, decide technically, and explore together.</li>
+          <li>Contributes in adjacent areas (product thinking, design, data) when the work needs it.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Is a frequent thought partner and technical advisor for PMs.</li>
-          <li>Respected by non-technical stakeholders for understanding business needs and providing reliable judgement. Can represent the entire engineering team in such conversations.</li>
-          <li>Proactively shares technical context and relevant information to business and product stakeholders to drive the right outcome for ambiguous and complex initiatives.</li>
-          <li>Can present larger technical initiatives to leadership.</li>
+          <li>Brings in partners from other functions and teams early, unprompted.</li>
+          <li>Leads efforts spanning product, design, data, and engineering when best placed to, regardless of title.</li>
+          <li>Can explain the customer and business context behind the team's work, and uses it to make tradeoffs.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Product and business leaders bring them in at the start of ambiguous initiatives.</li>
+          <li>Can explain the business model, customer segments, and key metrics, and how their work moves them.</li>
+          <li>Represents all of engineering to leadership.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Peer to leaders across Product in shaping strategy.</li>
+          <li>Translates business strategy into technical strategy, and back.</li>
         </ul>
       </td>
     </tr>
@@ -405,29 +507,32 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Knows how to debate important (risky/costly) trade-offs while also exhibiting flexibility.</li>
-          <li>Is always constructive in their communication, even in the face of significant disagreement.</li>
+          <li>Debates risky or costly tradeoffs while staying flexible.</li>
+          <li>Constructive even in strong disagreement.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Communicates clearly and concisely and with the appropriate level of technical detail depending on the audience.</li>
-          <li>Learns from debate and keeps an open, flexible, constructive attitude</li>
+          <li>Writes and speaks clearly for the audience: detail for engineers, outcomes for partners.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Assumes positive intent and models positive, empathetic communication internally.</li>
-          <li>Builds trust and understanding with those beyond engineering.</li>
-          <li>Can effectively present the team's work in larger forums with a non-technical audience.</li>
+          <li>Assumes positive intent; models empathetic communication.</li>
+          <li>Writes proposals, plans, and updates that others can act on without a meeting.</li>
+          <li>Presents the team's work to non-technical audiences and leadership.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Communicates unambiguously and makes their main points very clear.</li>
-          <li>Encourages ideas and suggestions even when they are wrong; can constructively redirect and improve others' work.</li>
-          <li>Recognizes and graciously handles topics of emotion or defensiveness.</li>
-          <li>Can sell Artsy to external candidates, tailoring the message to the individual.</li>
+          <li>Unambiguous, concise, and persuasive with any audience, including executives.</li>
+          <li>Writes the documents that align teams: strategies, proposals, postmortems.</li>
+          <li>Encourages ideas and redirects them constructively; handles emotion and defensiveness graciously.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Communicates technical strategy so the whole organization understands and acts on it.</li>
         </ul>
       </td>
     </tr>
@@ -445,63 +550,91 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td class="border-top">Senior Engineer 1</td>
       <td class="border-top">Senior Engineer 2</td>
       <td class="border-top">Staff Engineer</td>
+      <td class="border-top">Senior Staff Engineer</td>
     </tr>
     <tr>
-      <td>Oversight</td>
+      <td>Autonomy</td>
       <td>
         <ul>
-          <li>Can sequence tickets assigned by the team on a regular basis with guidance and knows how to get more when work is done.</li>
+          <li>Sequences assigned tickets with guidance; finds more when done.</li>
           <li>Understands team mission, goals, and backlog.</li>
-          <li>Can work autonomously on small tickets with minor supervision.</li>
+          <li>Works autonomously on small tickets with light supervision; checks direction early and often.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Self-directed, prioritizes own work on a regular basis.</li>
+          <li>Plans and sequences own work; steady progress without daily direction.</li>
           <li>Knows when to ask for help and how to get unblocked.</li>
-          <li>Understands business impact and rationale for their and their team's work.</li>
-          <li>Generally knows where the business is going.</li>
-          <li>Makes steady, well-paced progress without the need for constant input from others.</li>
+          <li>Can explain why the team's work matters to the business.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Makes tradeoffs between business impact and technical strategy in order to plan own work and guide the team's decision-making.</li>
-          <li>Regarded as a reliable team member who can own complex tasks end-to-end.</li>
-          <li>Has a very good understanding of the team's priorities and why they matter from a business context</li>
-          <li>Demonstrates fluency with team and business OKRs.</li>
+          <li>Weighs business impact against technical strategy in planning.</li>
+          <li>Owns complex tasks end-to-end.</li>
+          <li>Can explain the team's priorities and OKRs, and how their work ladders up.</li>
         </ul>
       </td>
-      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Understands the Artsy business and makes decisions based on its direction.</li>
-          <li>Proactively sets short to medium-term strategic technical direction and positively impacts business direction.</li>
-          <li>Not just aware of the business priorities, but actively promotes knowledge to other people about what's important for the business and how the work fits into that bigger picture.</li>
+          <li>Runs multi-month initiatives with little supervision; manager checks in on outcomes, not tasks.</li>
+          <li>Sets the team's technical priorities in line with business goals.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Sets medium-term technical direction for multiple teams, grounded in the business; influences business direction.</li>
+          <li>Picks the highest-leverage problems across teams without being pointed at them.</li>
+          <li>Explains business priorities so engineers can connect their work to the bigger picture.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Operates with the autonomy of a senior leader; accountable for org-wide technical direction.</li>
         </ul>
       </td>
     </tr>
     <tr>
       <td>Initiative</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
       <td>
         <ul>
-          <li>Has a bias for action, preferring to act, learn, and adjust as opposed to waiting for perfect information</li>
-          <li>Jumps on to outages, is not a passive bystander</li>
-          <li>Persistent in the face of roadblocks, dispatches them efficiently, pulling in others as necessary.</li>
-          <li>Takes initiative to identify opportunities and solve problems outside of focus area; interprets role broadly.</li>
+          <li>Flags blockers early; picks up the next thing without waiting to be asked.</li>
+          <li>Can explain the problem their work solves and for whom, or seek that understanding out.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Trusted to basically run with things with very little supervision beyond manager checking in.</li>
+          <li>Fixes what they notice (bugs, flaky tests, rough edges) without being asked.</li>
+          <li>Ships small changes quickly; observes and adjusts.</li>
+          <li>Understands the need before building and flags potential issues in advance.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Can drive change at the org level by identifying a critical need, spinning up a practice / working group / task force and seeing to completion.</li>
-          <li>Responsible for coordinating technical projects that involve other people and takes ownership to delegate out tasks and hold people accountable</li>
+          <li>Acts on incomplete information, then learns and adjusts.</li>
+          <li>Jumps on outages.</li>
+          <li>Persistent through roadblocks; pulls in others as needed.</li>
+          <li>Solves problems outside their focus area; interprets the role broadly.</li>
+          <li>Starts from the problem; brings evidence that it is (or isn't) worth solving.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies the team's most important problems and starts on them without being asked.</li>
+          <li>Takes responsibility for the team's results, not just their own tasks.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives org-level change: spots high-leverage needs across teams, rallies people, sees them through to completion.</li>
+          <li>Leads multi-team technical projects; delegates and holds people accountable for results.</li>
+          <li>Reframes problems and reevaluates direction when circumstances change.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Initiates and lands org-wide shifts, such as platform consolidation or new capabilities, with lasting results.</li>
+          <li>Identifies the organization's most critical problems; retires bets that stopped paying off.</li>
         </ul>
       </td>
     </tr>
@@ -509,30 +642,33 @@ To help with the visualisation of the ladder we have created this visual, inspir
       <td>Management relationship</td>
       <td>
         <ul>
-          <li>Sets the agenda during 1:1s with their manager.</li>
-          <li>Proactively raises issues and obstacles to their manager.</li>
-          <li>Works closely with team mates, mentor to get unblocked.</li>
+          <li>Sets the 1:1 agenda.</li>
+          <li>Raises issues and obstacles early.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Comes to manager with problems and potential causes.</li>
+          <li>Brings problems with likely causes.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Comes to manager with observations and constructive ideas for how to address them</li>
+          <li>Brings observations with constructive proposals.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Partners with manager on engineering-wide initiatives, proactively suggests problems and potential solutions.</li>
+          <li>Partners on engineering-wide initiatives; proposes problems and solutions.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Initiates discussion of meaty topics during series of 1:1.</li>
-          <li>Brings constructive ideas and action plans for sign-off.</li>
+          <li>Partners with their manager as a peer on org priorities; brings action plans, not just problems.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Peer to engineering leadership on org strategy, structure, and priorities.</li>
         </ul>
       </td>
     </tr>
@@ -541,15 +677,15 @@ To help with the visualisation of the ladder we have created this visual, inspir
 
 ## Engineering Management
 
-A manager’s role at Artsy balances people management responsibilities with team delivery responsibilities. As a people manager, they are responsible for hiring, retaining, growing and managing the performance of their reports. Additionally, they're expected to significantly impact teams' success through their own technical contribution and/or delivery management. Delivery management is broadly defined here as any non-coding activity that will help the team ship faster, with better quality, and with increased impact (for instance: improving team processes, mitigating risks around release planning, facilitating internal and external communication). As an engineering manager grows at Artsy, their scope of impact will increase from one team to multiple teams and from managing ICs to managing ICs and other EMs.
+A manager's role at Artsy balances people management with team delivery. As a people manager, they hire, retain, grow, and manage the performance of their reports. They are also expected to significantly impact their teams' success through their own technical contribution and delivery management. Managers shape opportunities into discrete initiatives or experiments, bringing their mix of product context and technical insight, improve the systems around their teams, and hold engineers to end-to-end ownership of outcomes. As managers grow, their scope expands from one team to many, and from managing engineers to managing managers.
 
-### tl;dr
+### Levels at a glance
 
-- Engineering Manager 1: Transitional from an Individual Contributor role, the main focus is learn how to manage people.
-- Engineering Manager 2: Proficient at managing 6+ Individual Contributors and act as a delivery multiplier on their team.
-- Senior Engineering Manager: Has meaningful delivery impact across multiple teams and starts having engineering org wide impact, can start learning how to manage managers.
-- Director of Engineering: Proficient at managing Engineering Managers and has consistent engineering org wide impact.
-- Senior Director of Engineering: Has consistent company wide impact.
+- Engineering Manager 1 (M2): Transitioning from an individual contributor role; focused on learning to manage people.
+- Engineering Manager 2 (M3): Manages a full team; shapes opportunities into initiatives and multiplies the team's delivery.
+- Senior Engineering Manager (M4): Raises impact per person across multiple teams; drives engineering-wide improvements; may start managing managers.
+- Director of Engineering (M5): Manages engineering managers; accountable for the technical roadmap and the cost and output of their organization.
+- Senior Director of Engineering (M6): Sets engineering's operating model; consistent company-wide impact.
 
 ### Evaluation criteria
 
@@ -561,188 +697,333 @@ A manager’s role at Artsy balances people management responsibilities with tea
   - Level and type of impact made via decisions and people direction
 - Influence
   - Nature and level of influence on projects, strategy, and internal and external contacts
-  - Size and complexity of managing organizations
+  - Size and complexity of the organization managed
 - Discretion
   - Nature of guidance received
   - Nature of guidance provided to others
 
-### Engineering Management Ladder
+### People & Business Leadership
 
 <table class="data-table">
   <tbody>
     <tr>
-      <td class="border-top">Artsy Level</td>
-      <td class="border-top">Title</td>
-      <td class="border-top">People & Business Leadership</td>
-      <td class="border-top">Impact</td>
-      <td class="border-top">Influence</td>
-      <td class="border-top">Discretion</td>
+      <td class="border-top">People &amp; business leadership</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
     </tr>
     <tr>
-      <td class="border-top">M2</td>
+      <td>Hiring</td>
+      <td>
+        <ul>
+          <li>Owns a hiring pipeline for a junior role (job description, sourcing, interviews, closing, onboarding) with manager support.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Owns and improves a hiring pipeline; fills roles with strong, diverse candidates in reasonable time.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Has improved engineer hiring across pipelines: time to fill, quality, or diversity.</li>
+          <li>Owns an engineering manager hiring pipeline with manager support.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives and improves engineering manager hiring.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives Director hiring.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Coaching and growth</td>
+      <td>
+        <ul>
+          <li>Manages engineers up to Senior Engineer 1; reports have the skills their team needs and a path to the next level.</li>
+          <li>Runs effective 1:1s and development conversations; participates in calibration.</li>
+          <li>Connects reports' work to OKRs and company goals.</li>
+          <li>Sets each report concrete growth goals, such as shipping in an unfamiliar system or adopting and sharing a new workflow.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Coaches senior engineers; their growth shows in team results.</li>
+          <li>Reports can name their strengths and do work that uses them.</li>
+          <li>Creates regular chances for the team to hear from customers and learn the business.</li>
+          <li>Expects curiosity and experimentation; recognizes autonomy, learning, and collaboration in feedback and calibration.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Starts managing engineering managers.</li>
+          <li>Has grown senior and staff engineers into multipliers for their teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Coaches engineering managers to be effective communicators and managers of people.</li>
+          <li>Engineering manager reports' teams deliver results.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Manages Directors and engineering managers; grows engineering leaders.</li>
+          <li>Teams make decisions aligned with company and engineering strategy without escalating.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Performance</td>
+      <td>
+        <ul>
+          <li>Provides timely, actionable feedback.</li>
+          <li>Addresses performance issues with manager support.</li>
+          <li>Holds engineers to owning quality and results end-to-end.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Addresses performance issues promptly and with empathy.</li>
+          <li>In calibration, weighs initiative alongside what reached production and how well it runs.</li>
+          <li>Names gaps in pace, breadth, or ownership directly and kindly.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+### Impact
+
+<table class="data-table">
+  <tbody>
+    <tr>
+      <td class="border-top">Impact</td>
       <td class="border-top">Engineering Manager 1</td>
-      <td class="border-top">
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Delivery</td>
+      <td>
         <ul>
-          <li>Can own a hiring pipeline (including: JD, sourcing, interview process, closing, onboarding) for a junior role with support from their manager.</li>
-          <li>Can manage effectively Engineering 1, 2 and Senior Eng 1 ICs, ensure engineers have the skills needed to support their team and help them grow to the next level.</li>
-          <li>Can address performance issues with support from their manager.</li>
-          <li>Knows how to run 1:1s effectively; facilitates constructive development conversations and reviews; and participates in Engineering Calibration.</li>
-          <li>Ensures engineers understand how the work they are doing ladders up to OKRs & wider company goals.</li>
+          <li>Reports consistently deliver high-quality work.</li>
+          <li>Improves the systems around the team: tools, processes, patterns, and the obstacles that slow it down.</li>
+          <li>Tracks team health and delivery; raises problems early.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Ensures that their reports consistently deliver high quality work.</li>
-          <li>Active contributor in a given product / platform team.</li>
-          <li>Proactively monitors team health and delivery.</li>
-          <li>Identifies team dysfunctions and, where necessary, makes them visible in contexts such as team retrospectives or manager forums.</li>
+          <li>Shapes opportunities into discrete initiatives or experiments, bringing product context and technical insight.</li>
+          <li>Works with the team to meet its goals; measurably accelerates delivery and impact over the quarter.</li>
+          <li>Removes busywork so engineers spend their time shipping, with autonomy over how.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Builds strong ties to the rest of the engineering manager community and activity participates in manager-wide forums.</li>
-          <li>Knows how to get high quality feedback from PMs and other members of their reports' teams.</li>
+          <li>Has led teams through ambiguous, complex situations to results aligned with company priorities.</li>
+          <li>Measurably accelerates delivery and impact across multiple teams.</li>
+          <li>Expects more impact per person and wider scope from each team; invests in tooling that removes toil across teams.</li>
+          <li>Teams show urgency and user focus; has run experiments in how they work and kept what worked.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives execution of large, complex initiatives.</li>
+          <li>Accountable for a long-term technical roadmap that supports business needs and unlocks growth.</li>
+          <li>Cost-justifies the organization's investments; grows leverage per person rather than headcount.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Leaders under them set ambitious goals and improve execution speed, quality, and health quarter over quarter.</li>
+          <li>Drives execution of company-wide initiatives.</li>
+          <li>Sets engineering's operating model; accountable for its cost and output against company goals.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>Team health</td>
+      <td>
+        <ul>
+          <li>Surfaces team dysfunctions in retrospectives or manager forums.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Resolves team health issues in their own and their reports' teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies and addresses issues across multiple teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies and addresses issues across teams and disciplines.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>Engineering-wide improvement</td>
+      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Has led at least one engineering-wide improvement.</li>
+          <li>Spreads quality and delivery practices between teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Regularly drives engineering-wide improvements.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Identifies engineering-wide problems before others raise them and drives the fixes.</li>
+        </ul>
+      </td>
+      <td>&nbsp;</td>
+    </tr>
+  </tbody>
+</table>
+
+### Influence
+
+<table class="data-table">
+  <tbody>
+    <tr>
+      <td class="border-top">Influence</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
+      <td class="border-top">Senior Engineering Manager</td>
+      <td class="border-top">Director of Engineering</td>
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Cross-functional partnership</td>
+      <td>
+        <ul>
+          <li>Gets high-quality feedback on reports from partners and teammates.</li>
+          <li>Active in the engineering manager community and its forums.</li>
           <li>Identifies team staffing needs.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Will usually have 2-4 direct reports.</li>
-          <li>Provides timely, actionable feedback.</li>
-          <li>Enlists support from their manager to establish the right growth path for their reports.</li>
-          <li>This is usually a transitional step into management for an established Senior Engineer. This level is internal only (i.e. we won't hire into this level) and we expect EM1 to grow to EM2 within ~18m or so.</li>
+          <li>Partners treat them as a thought partner on team strategy.</li>
+          <li>Drives team-wide improvements with partners.</li>
+          <li>Uses partner input to make staffing decisions that balance business needs and reports' growth.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Works directly with Product leadership; brought in on decisions affecting their teams.</li>
+          <li>Has driven improvements across teams by influencing partners and senior engineers, not by authority.</li>
+          <li>Understands the business model and economics well enough to propose where people and spend go.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Drives Product changes with its leadership team.</li>
+          <li>Has working relationships across the company and can explain each area's business needs.</li>
+          <li>Gives feedback on and influences company strategy.</li>
+          <li>Writes the strategy and operating documents their organization runs on.</li>
+          <li>Participates in cross-org leadership forums and decisions.</li>
+          <li>Delegates; their impact comes through others' work rather than their own.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Has standing partnerships with organizations outside Product.</li>
         </ul>
       </td>
     </tr>
+  </tbody>
+</table>
+
+### Discretion
+
+<table class="data-table">
+  <tbody>
     <tr>
-      <td class="border-top">M3</td>
-      <td class="border-top">Engineer Manager 2</td>
-      <td class="border-top">
-        <ul>
-          <li>Can own a hiring pipeline and drive improvements to successfully fill open roles with high quality candidates without compromising on diversity within a reasonable timeline.</li>
-          <li>Effectively coaches senior engineers in a way that lines up with team goals.</li>
-          <li>Knows how to help engineers identify their superpowers and increase their impact by leaning into their strengths.</li>
-          <li>Addresses performance issues in a timely manner and with empathy.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Works closely with the team to meet the sprint goals; significantly accelerates the delivery and increases the impact of the team throughout the quarter.</li>
-          <li>Effectively addresses team health issues both in their own and their reports' teams when need be.</li>
-          <li>Leads some engineering wide improvements.</li>
-          <li>Partners effectively with the core team to get their team to a higher performing state.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Develops strong collaboration with PMs and can give feedback on the teams' strategy.</li>
-          <li>Facilitates cross pollination to improve quality and delivery processes.</li>
-          <li>Leverages insights from XFN partners to make globally optimal staffing decisions, aligning business needs with their reports' growth opportunities.</li>
-          <li>Can effectively collaborate with XFN partners to drive team wide improvements.</li>
-          <li>Knows how best to leverage strong technical guidance and / or effective delivery management to accelerate team's impact.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Will usually have 6+ Eng IC Reports.</li>
-          <li>Establishes the right growth path for their reports with minimal guidance from their manager.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td class="border-top">M4</td>
+      <td class="border-top">Discretion</td>
+      <td class="border-top">Engineering Manager 1</td>
+      <td class="border-top">Engineering Manager 2</td>
       <td class="border-top">Senior Engineering Manager</td>
-      <td class="border-top">
-        <ul>
-          <li>Optimizes Eng IC hiring at scale and across pipelines.</li>
-          <li>Starts managing Engineering Managers.</li>
-          <li>Can own a EM hiring pipeline with support from their manager.</li>
-          <li>Can grow senior and staff engineers to have a multiplier effect on their team.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Can navigate and lead teams through ambiguous situations, tackle complex issues, and align strategy with company priorities.</li>
-          <li>Significantly accelerates the delivery and increases the impact of multiple teams.</li>
-          <li>Guides teams to provide maximum, user-focused impact. Pushes team to demonstrate greater sense of urgency. Constantly experiments with ways to become more efficient.</li>
-          <li>Regularly drives engineering wide improvements.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Develops strong collaboration with PDDE Leadership team members.</li>
-          <li>Can successfully influence XFN partners and senior engineers to drive improvements across teams.</li>
-          <li>Suggest optimal resource allocation given business goals and constraints.</li>
-          <li>Knows how to combine technical guidance, delivery management and coaching to increase teams' impact.</li>
-          <li>Proactively identifies issues across multiple teams and effectively addresses them.</li>
-        </ul>
-      </td>
-      <td class="border-top">
-        <ul>
-          <li>Get supports from their manager to establish the right growth path for their EM reports, autonomously drives career of all their ICs reports.</li>
-        </ul>
-      </td>
-    </tr>
-    <tr>
-      <td class="border-top">M5</td>
       <td class="border-top">Director of Engineering</td>
-      <td class="border-top">
+      <td class="border-top">Senior Director of Engineering</td>
+    </tr>
+    <tr>
+      <td>Autonomy</td>
+      <td>
         <ul>
-          <li>Manage and coach Engineering Managers to be effective communicators and managers of their people.</li>
-          <li>Can drive and improve EM hiring pipeline.</li>
-          <li>Ensures that EMs are mentoring and managing teams effectively towards results.</li>
+          <li>Sets reports' growth paths with manager support.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Proactively identifies and drives engineering wide improvements.</li>
-          <li>Proactively identifies issues across teams and disciplines and effectively addresses them.</li>
-          <li>Drives execution of large & complex PDDE initiatives.</li>
-          <li>Is accountable for long term technical roadmap to support the business needs and unlock growth.</li>
+          <li>Sets reports' growth paths with minimal guidance.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Drives PDDE changes in close partnership with PDDE Leadership team.</li>
-          <li>Actively participates in cross-org leadership activities.</li>
-          <li>Leverages network across the company to develop strong empathy for the various business needs.</li>
-          <li>Can give effective feedback on and influence company strategy.</li>
-          <li>Regularly delegates and increases own impact by helping others to achieve more.</li>
+          <li>Drives engineer reports' careers autonomously; engineering manager reports' with manager support.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Works in partnership (provides input and data) with leadership to set goals and objectives for area of responsibility.</li>
-          <li>Plans the growth of their organization and scales the team.</li>
+          <li>Sets goals, staffing, and budget for their area with leadership, then executes without supervision.</li>
+          <li>Plans and scales their organization.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Influences company strategy and results through leadership input and ownership of key business operations.</li>
+          <li>Has brought the company new solutions or market opportunities from technical expertise and business understanding.</li>
         </ul>
       </td>
     </tr>
     <tr>
-      <td class="border-top">M6</td>
-      <td class="border-top">Senior Director of Engineering</td>
-      <td class="border-top">
+      <td>Scope</td>
+      <td>
         <ul>
-          <li>Can manage Directors as well as EMs.</li>
-          <li>Can drive Director hiring pipeline.</li>
-          <li>Grows engineering leaders.</li>
-          <li>Provides the right balance of direction and empowerment so EMs and teams make decisions that are aligned with the company and engineering strategy and goals.</li>
+          <li>A few direct reports.</li>
+          <li>A transitional step for an established senior engineer; internal only, with growth to Engineering Manager 2 expected within about 18 months.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Guide teams and their leaders in setting aggressive OKRs and goals that maximize impact while continually improving their ability to execute more quickly, effectively, and healthily towards delivering results.</li>
-          <li>Drives execution of company-wide initiatives.</li>
+          <li>A full team of engineers.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Builds effective collaboration with other organizations outside of PDDE.</li>
+          <li>Multiple teams; may include engineering managers.</li>
         </ul>
       </td>
-      <td class="border-top">
+      <td>
         <ul>
-          <li>Influences future strategy and results through input to leadership teams and management of key business operations.</li>
-          <li>Develops innovative ideas, solutions and market opportunities by integrating expertise in area and understanding of the business and market.</li>
+          <li>Engineering managers and their teams.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Directors, engineering managers, and their organizations.</li>
         </ul>
       </td>
     </tr>
