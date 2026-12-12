@@ -40,6 +40,7 @@ Sidekiq,adopt,tools,FALSE,
 Terraform,adopt,tools,FALSE,
 Unleash,adopt,tools,TRUE,"An open-source solution for feature-flagging, gradual roll-outs, and split-testing with SDKs for multiple languages"
 Machine facing LLM text generation,trial,techniques,TRUE,"Currently being used for GenomeBot and artwork captions"
+Airbyte,trial,tools,TRUE,"Self-hosted ELT ingestion from databases and APIs into Redshift, run on Kubernetes and triggered from Airflow"
 Expo Updates,trial,tools,TRUE,Allows for delivering over-the-air updates to React Native apps.
 Standard Ruby,trial,tools,TRUE,"After a few weeks living with this officially adopt."
 Apollo mcp,assess,languages & frameworks,TRUE,"Apollo MCP Server provides a standard way for AI models to access and orchestrate your APIs running with Apollo."
